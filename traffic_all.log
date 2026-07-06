@@ -1,0 +1,1718 @@
+
+============================================================
+  SESSION 2026-06-17T21:02:40.827483
+============================================================
+RESP 200 https://pintia.cn/home
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://static.pintia.cn/sparkling-daydream/93581.f96edb49f9f324398730.js
+  SNIPPET: (()=>{var ri=Object.defineProperty;var lo=Object.getOwnPropertySymbols;var oi=Object.prototype.hasOwnProperty,ii=Object.prototype.propertyIsEnumerable;var uo=(F,l,e)=>l in F?ri(F,l,{enumerable:!0,configurable:!0,writable:!0,value:e}):F[l]=e,co=(F,l)=>{for(var e in l||(l={}))oi.call(l,e)&&uo(F,e,l[e]);if(lo)for(var e of lo(l))ii.call(l,e)&&uo(F,e,l[e]);return F};(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[93581],{48579:(F,l,e)=>{"use strict";e.d(l,{Z:()=>b});var n=e(8081),r=e.n(n),a=e(23645),o=e.n(a),h=o()(r());h.push([F.id,'.introjs-overlay{position:absolute;box-sizing:content-box;z-index:999999;opacity:0;transition:all .3s ease-out}.introjs-showElement{z-index:9999999!important}tr.introjs-showElement>td{z-index:9999999!important;position:relative}tr.introjs-showElem
+RESP 200 https://static.pintia.cn/sparkling-daydream/persistent/3rd-party.50a7cca7467f5940464c.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[28158],{64448:(d,m,t)=>{"use strict";var s=t(67294),a=t(63840);function o(e){for(var r="https://reactjs.org/docs/error-decoder.html?invariant="+e,u=1;u<arguments.length;u++)r+="&args[]="+encodeURIComponent(arguments[u]);return"Minified React error #"+e+"; visit "+r+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}var l=new Set,c={};function v(e,r){h(e,r),h(e+"Capture",r)}function h(e,r){for(c[e]=r,e=0;e<r.length;e++)l.add(r[e])}var y=!(typeof window=="undefined"||typeof window.document=="undefined"||typeof window.document.createElement=="undefined"),x=Object.prototype.hasOwnProperty,E=/^[:A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D\u037F-\
+RESP 200 https://static.pintia.cn/sparkling-daydream/main.03789c6fa657fa915c8c.js
+  SNIPPET: (()=>{(()=>{var __webpack_modules__={9257:(C,i,t)=>{"use strict";t.d(i,{Z:()=>x});var e=t(8081),l=t.n(e),s=t(23645),o=t.n(s),c=t(61667),n=t.n(c),w=new URL(t(42510),t.b),d=o()(l()),_=n()(w);d.push([C.id,`/*
+! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size a
+RESP 200 https://static.pintia.cn/sparkling-daydream/67804.6fe3dceb7ee950e56336.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[67804],{79446:(_,k,w)=>{var f=w(69155),v=w(19885),e="aokcdqn3ly@e629dabd48a9933",a=function(t,i){var u;{if(i.t!=="error"||!(u=t.requestQueue[0])||u.t!=="error"||i.msg!==u.msg){if(i.t==="behavior"){var r=t.requestQueue&&t.requestQueue.length;if(r>0&&t.requestQueue[r-1].t==="behavior"){var s=i.behavior||[];t.requestQueue[r-1].behavior.concat(s)}else t.requestQueue.push(i)}else t.requestQueue.unshift(i);return t.onReady(function(){t.requestTimmer=f.delay(function(){t.clear()},t.requestQueue[0]&&t.requestQueue[0].t==="error"?3e3:-1)}),!0}u.times++}},o=function(t){return this.ver="1.8.30",this._conf=f.ext({},o.dftCon),this.sampleCache={},this.requestQueue=[],this.selfQueue=[],this.sdkFlag=!0,this.hash=f.seq(),this.resetPag
+RESP 200 https://static.pintia.cn/sparkling-daydream/78564.07b48284097ea9de11ac.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[78564],{78564:(C,F,A)=>{A.r(F),A.d(F,{default:()=>B});const B={BatchAddStatus:{name:{EXISTED:"\u5DF2\u5B58\u5728",FAIL:"\u6DFB\u52A0\u5931\u8D25",FAILED:"\u5931\u8D25",NEW:"\u65B0\u589E",PENDING:"\u5F85\u786E\u8BA4",REJECTED:"\u65E0\u6CD5\u6DFB\u52A0",SUCCEEDED:"\u6DFB\u52A0\u6210\u529F"}},BillAccountType:{name:{NONE:"\u65E0",ORGANIZATION:"\u5355\u4F4D",USER:"\u94BB\u77F3",USER_REWARD:"\u91D1\u5E01"}},UnifiedPayChargeMethod:{name:{ALIPAY:"\u652F\u4ED8\u5B9D",CHARGE_CODE:"\u5145\u503C\u7801",OFFLINE:"\u7EBF\u4E0B",UNKNOWN:"\u672A\u77E5",WXPAY:"\u5FAE\u4FE1"}},BillStatus:{name:{CLOSED:"\u5DF2\u5173\u95ED",PENDING:"\u5F85\u4ED8\u6B3E",SUCCESS:"\u5DF2\u5B8C\u6210",UNKNOWN_STATUS:"\u672A\u77E5"}},BillType:{nam
+RESP 200 https://static.pintia.cn/sparkling-daydream/92406.49286a22015edb2d29ba.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[92406],{92406:(E,u,e)=>{e.r(u),e.d(u,{default:()=>F});const F={PeerReviewDetail:{score:"\u8BC4\u5206",judgeDetail:"\u8BC4\u5206\u8BE6\u60C5",comment:"\u8BC4\u8BED",isIllegal:"\u662F\u5426\u8FDD\u89C4",illegalityDetail:"\u8FDD\u89C4\u8BE6\u60C5"},Bill:{account:"\u4EA4\u6613\u8D26\u6237",amount:"\u91D1\u989D",chargeCode:"\u5145\u503C\u4EE3\u7801",unfinishedResponse:"\u7B2C\u4E09\u65B9\u652F\u4ED8\u57FA\u7840\u4FE1\u606F",createAt:"\u4EA4\u6613\u65F6\u95F4",description:"\u63CF\u8FF0",discountType:"\u4F18\u60E0\u7C7B\u578B",id:"ID",objectPrice:"\u5355\u4EF7",oldBalance:"\u4F59\u989D",operatorUserId:"\u64CD\u4F5C\u4EBA",purchaseObject:"\u652F\u4ED8\u5BF9\u8C61",rewardRecord:"\u5956\u52B1\u8BB0\u5F55",status:"\
+RESP 200 https://static.pintia.cn/sparkling-daydream/31322.739ffde6ac83f6a92935.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[31322],{31322:(n,E,B)=>{B.r(E),B.d(E,{default:()=>t});const t={common:{action:"\u64CD\u4F5C",add:"\u65B0\u589E",all:"\u5168\u90E8",cancel:"\u53D6\u6D88",collapse:"\u6536\u8D77",confirm:"\u786E\u8BA4",create:"\u521B\u5EFA",delete:"\u5220\u9664",download:"\u4E0B\u8F7D",edit:"\u7F16\u8F91",editFn:u=>`\u7F16\u8F91${u}`,expand:"\u5C55\u5F00",false:"\u5426",notProvided:"\u672A\u63D0\u4F9B",remove:"\u79FB\u9664",save:"\u4FDD\u5B58",selectAll:"\u5168\u9009",settings:"\u8BBE\u7F6E",status:"\u72B6\u6001",submit:"\u63D0\u4EA4",true:"\u662F",update:"\u66F4\u65B0",updateFn:u=>`\u66F4\u65B0${u}`,view:"\u67E5\u770B",viewFn:u=>`\u67E5\u770B${u}`,error:"\u9519\u8BEF",warning:"\u8B66\u544A",detail:"\u8BE6\u60C5",operation:
+RESP 200 https://static.pintia.cn/sparkling-daydream/4341.ba7ea63d114092a80c19.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[4341],{4341:(o,F,t)=>{t.r(F),t.d(F,{default:()=>B});const B={components:{Assets:{Logo:{esMarket:"ES \u6559\u80B2\u8D85\u5E02",pta:"PTA \u7A0B\u5E8F\u8BBE\u8BA1\u7C7B\u5B9E\u9A8C\u8F85\u52A9\u6559\u5B66\u5E73\u53F0"}},Auth:{AuthFormContainer:{welcomeText1:"\u53EA\u9700\u4E00\u4E2A\u767E\u817E\u901A\u884C\u8BC1\u8D26\u53F7",welcomeText2:"\u5373\u53EF\u8BBF\u95EE\u767E\u817E\u6559\u80B2\u65D7\u4E0B\u6240\u6709\u4EA7\u54C1"}},Charge:{ChargeCard:{amountPayable:"\u5E94\u4ED8\u91D1\u989D",diamond:"\u94BB\u77F3",diamondUseHint1:"\u94BB\u77F3\u53EF\u4EE5\u7528\u6765\u8D2D\u4E70\u767E\u817E\u6240\u6709\u4ED8\u8D39\u670D\u52A1\u3001\u8BD5\u5377",diamondUseHint2:"\u94BB\u77F3\u4EC5\u80FD\u7528\u4E8E\u5151\u6362\u767E
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"phoneLogin":false}
+RESP 200 https://static.pintia.cn/assets/fonts.css
+  SNIPPET: /* This file has been uploaded to CDN and will be loaded at the beginning of index.template.html */
+/* Font files are expected to be upload to the same path as this file */
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 100 300;
+  font-display: swap;
+  src: local('JetBrains Mono Light'), url('JetBrainsMono-Light.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('JetBrains Mono Regular'), url('JetBrainsMono-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: local('JetBrains Mono Bold'), url('JetBrainsMono-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+RESP 200 https://static.pintia.cn/assets/katex.min.css
+  SNIPPET: @font-face{font-family:KaTeX_AMS;font-style:normal;font-weight:400;src:url(fonts/KaTeX_AMS-Regular.woff2) format("woff2"),url(fonts/KaTeX_AMS-Regular.woff) format("woff"),url(fonts/KaTeX_AMS-Regular.ttf) format("truetype")}@font-face{font-family:KaTeX_Caligraphic;font-style:normal;font-weight:700;src:url(fonts/KaTeX_Caligraphic-Bold.woff2) format("woff2"),url(fonts/KaTeX_Caligraphic-Bold.woff) format("woff"),url(fonts/KaTeX_Caligraphic-Bold.ttf) format("truetype")}@font-face{font-family:KaTeX_Caligraphic;font-style:normal;font-weight:400;src:url(fonts/KaTeX_Caligraphic-Regular.woff2) format("woff2"),url(fonts/KaTeX_Caligraphic-Regular.woff) format("woff"),url(fonts/KaTeX_Caligraphic-Regular.ttf) format("truetype")}@font-face{font-family:KaTeX_Fraktur;font-style:normal;font-weight:700;src:u
+RESP 200 https://static.pintia.cn/sparkling-daydream/10076.9c4a28034797e8beb142.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[10076],{96326:(H,V,v)=>{"use strict";v.d(V,{fi:()=>ui});function m(t){if(t==null)return window;if(t.toString()!=="[object Window]"){var e=t.ownerDocument;return e&&e.defaultView||window}return t}function N(t){var e=m(t).Element;return t instanceof e||t instanceof Element}function y(t){var e=m(t).HTMLElement;return t instanceof e||t instanceof HTMLElement}function R(t){if(typeof ShadowRoot=="undefined")return!1;var e=m(t).ShadowRoot;return t instanceof e||t instanceof ShadowRoot}var E=Math.max,C=Math.min,S=Math.round;function B(){var t=navigator.userAgentData;return t!=null&&t.brands&&Array.isArray(t.brands)?t.brands.map(function(e){return e.brand+"/"+e.version}).join(" "):navigator.userAgent}function h(){return!/^((?!
+RESP 200 https://static.pintia.cn/sparkling-daydream/96031.1d65ba941c6b17795ff4.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[96031],{24371:(L,C,t)=>{t.d(C,{Z:()=>y});var o=t(8081),O=t.n(o),P=t(23645),E=t.n(P),v=E()(O());v.push([L.id,`.DraggingContainer_oLG87 {
+  position: fixed;
+  display: block;
+  z-index: 20;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.dragHandle {
+  cursor: grab;
+}
+
+.dragging .dragHandle {
+  pointer-events: none;
+}
+
+body.dragging .dragarea {
+  cursor: grabbing;
+}
+
+body.dragging {
+  cursor: grabbing !important;
+}
+`,""]),v.locals={DraggingContainer:"DraggingContainer_oLG87"};const y=v},37835:(L,C,t)=>{t.d(C,{Z:()=>y});var o=t(8081),O=t.n(o),P=t(23645),E=t.n(P),v=E()(O());v.push([L.id,`.LoadingBar_iY6lY {
+  position: fixed;
+  top: 0;
+  left: 
+RESP 200 https://static.pintia.cn/sparkling-daydream/2823.3cdcf8fad31f60c772f8.chunk.js
+  SNIPPET: "use strict";(()=>{var dr=Object.defineProperty,pr=Object.defineProperties;var mr=Object.getOwnPropertyDescriptors;var nn=Object.getOwnPropertySymbols;var Pn=Object.prototype.hasOwnProperty,Sn=Object.prototype.propertyIsEnumerable;var On=pe=>{throw TypeError(pe)};var Rn=(pe,Q,i)=>Q in pe?dr(pe,Q,{enumerable:!0,configurable:!0,writable:!0,value:i}):pe[Q]=i,E=(pe,Q)=>{for(var i in Q||(Q={}))Pn.call(Q,i)&&Rn(pe,i,Q[i]);if(nn)for(var i of nn(Q))Sn.call(Q,i)&&Rn(pe,i,Q[i]);return pe},ae=(pe,Q)=>pr(pe,mr(Q));var we=(pe,Q)=>{var i={};for(var t in pe)Pn.call(pe,t)&&Q.indexOf(t)<0&&(i[t]=pe[t]);if(pe!=null&&nn)for(var t of nn(pe))Q.indexOf(t)<0&&Sn.call(pe,t)&&(i[t]=pe[t]);return i};var hr=(pe,Q)=>()=>(Q||pe((Q={exports:{}}).exports,Q),Q.exports);var An=(pe,Q,i)=>Q.has(pe)||On("Cannot "+i);var at=(
+RESP 200 https://static.pintia.cn/sparkling-daydream/85402.0fd32e1560ab2ad8c1b5.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[85402],{61053:(ft,B,v)=>{"use strict";v.d(B,{Z:()=>z});var H=v(8081),it=v.n(H),nt=v(23645),K=v.n(nt),j=v(61667),Z=v.n(j),rt=new URL(v(86527),v.b),P=K()(it()),I=Z()(rt);P.push([ft.id,`/*!
+ * Viewer.js v1.7.1
+ * https://fengyuanchen.github.io/viewerjs
+ *
+ * Copyright 2015-present Chen Fengyuan
+ * Released under the MIT license
+ *
+ * Date: 2020-09-29T13:45:16.438Z
+ */
+
+.viewer-zoom-in::before,
+.viewer-zoom-out::before,
+.viewer-one-to-one::before,
+.viewer-reset::before,
+.viewer-prev::before,
+.viewer-play::before,
+.viewer-next::before,
+.viewer-rotate-left::before,
+.viewer-rotate-right::before,
+.viewer-flip-horizontal::before,
+.viewer-flip-vertical::before,
+.viewer-fullscreen::before,
+.viewer-fullscreen-exit::before,
+.viewe
+RESP 200 https://static.pintia.cn/sparkling-daydream/57510.dac6f1a23916828fcf12.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[57510],{57510:(Tn,St,Rt)=>{Rt.d(St,{Z:()=>Yt});const{entries:Ue,setPrototypeOf:Fe,isFrozen:bt,getPrototypeOf:Ot,getOwnPropertyDescriptor:yt}=Object;let{freeze:g,seal:y,create:me}=Object,{apply:pe,construct:de}=typeof Reflect!="undefined"&&Reflect;g||(g=function(o){return o}),y||(y=function(o){return o}),pe||(pe=function(o,l){for(var a=arguments.length,c=new Array(a>2?a-2:0),b=2;b<a;b++)c[b-2]=arguments[b];return o.apply(l,c)}),de||(de=function(o){for(var l=arguments.length,a=new Array(l>1?l-1:0),c=1;c<l;c++)a[c-1]=arguments[c];return new o(...a)});const ee=A(Array.prototype.forEach),Lt=A(Array.prototype.lastIndexOf),He=A(Array.prototype.pop),B=A(Array.prototype.push),Dt=A(Array.prototype.splice),te=A(Stri
+RESP 200 https://static.pintia.cn/sparkling-daydream/81648.d92c0714cc1271665b54.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[81648],{62878:(S,w,r)=>{r.d(w,{Z:()=>L});var e=r(85893),g=r(78349),l=r(35880),M=r(38740),E=r(97877),B=r(70061),u=r(67294);const{Button:R}=l,{DropdownMenu:T,DropdownMenuGroup:N,DropdownMenuContent:y,DropdownMenuItem:C,DropdownMenuTrigger:U,DropdownMenuSeparator:j,DropdownMenuSub:i,DropdownMenuSubContent:_,DropdownMenuSubTrigger:c,DropdownMenuLabel:b}=M,I=K=>K.every(p=>p.icon);class L extends u.PureComponent{constructor(){super(...arguments),this.renderMenuItem=(p,P)=>{if(p.type==="group"){const t=p.items||[],d=I(t);return(0,e.jsxs)(N,{children:[p.label&&(0,e.jsx)(b,{className:p.className,children:p.label}),t.map((v,h)=>(0,e.jsx)(u.Fragment,{children:this.renderMenuItem(v,d)},h))]})}const[D,n]=(0,B.Ro)(p.di
+RESP 200 https://static.pintia.cn/sparkling-daydream/6175.2dc7343e8c8dc4efa951.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[6175],{41650:(D,x,e)=>{e.d(x,{A:()=>N,w:()=>h});var t=e(58707);const h=(0,t.createAPI)({zone:"sparkling-daydream",service:"Notification",name:"ListNotifications",method:"GET",type:"QUERY",path:"/api/notifications",queries:["filter","page","limit","orderBy","asc"]}),N=(0,t.createAPI)({zone:"sparkling-daydream",service:"Notification",name:"ReadNotifications",method:"POST",type:"MUTATE",path:"/api/notifications/read",body:["notificationIds","all"]})},60101:(D,x,e)=>{e.d(x,{ZP:()=>P});var t=e(85893),h=e(90829),N=e(78349),c=e(78740),g=e(59144),v=e(96120),U=e.n(v),B=e(67294),M=e(70061);const p=({alt:s})=>(0,t.jsx)("img",{className:"default",src:h,alt:s});class A extends B.PureComponent{render(){const{src:d,alt:
+RESP 200 https://static.pintia.cn/sparkling-daydream/18528.ea7657b759c02f87a883.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[18528],{2692:(R,b,t)=>{t.d(b,{Z:()=>E});var n=t(8081),f=t.n(n),v=t(23645),p=t.n(v),o=p()(f());o.push([R.id,`.paginationWrapper_URO_l {
+  container-type: inline-size;
+}
+@container (min-width: 500px) {
+  .paginationInner_m7kwc {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .paginationSummary_mJk8J {
+    text-align: left;
+  }
+  .paginationControls_bQwWr {
+    justify-content: flex-start;
+  }
+}
+.pageItem_NmC03 {
+  display: flex;
+  height: 2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  border-width: 1px;
+  border-color: transparent;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+  font-family: ui-monospac
+RESP 200 https://static.pintia.cn/sparkling-daydream/69856.08ad1323436ffd9cd04f.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[69856],{88467:(re,U,e)=>{"use strict";e.d(U,{Z:()=>R});var a=e(8081),D=e.n(a),S=e(23645),B=e.n(S),E=B()(D());E.push([re.id,`@keyframes fadeIn_E6kBa {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.codeEditor_CHvdZ {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.codeEditor_CHvdZ .cm-editor {
+  flex-grow: 1;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 1px solid var(--border-all);
+  line-height: 1.75;
+  z-index: 0;
+}
+.codeEditor_CHvdZ .cm-editor.cm-focused,
+.codeEditor_CHvdZ .cm-editor:focus {
+  outline: none;
+}
+.codeEditor_CHvdZ .cm-content {
+  padding: 0.5rem 0;
+}
+.codeEditor_CHvdZ .cm-line {
+  padding-left: 0.5rem;
+}
+.codeEditor_CHvdZ .cm-scroller {
+RESP 200 https://static.pintia.cn/sparkling-daydream/89999.3250d2ddcb8473c588f2.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[89999,89026],{49693:(b,u,t)=>{t.d(u,{Z:()=>r});var n=t(8081),m=t.n(n),o=t(23645),l=t.n(o),e=l()(m());e.push([b.id,`.footer_Gb6Az {
+  padding: 25px 0;
+  border-top: 8px solid var(--color-primary);
+  color: hsla(0, 0%, 100%, 0.6);
+  background: var(--text-darkest);
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.footer_Gb6Az p {
+  margin: 0;
+}
+.footer_Gb6Az p,
+.footer_Gb6Az li,
+.footer_Gb6Az span {
+  margin: 0;
+  padding: 11px 0;
+  font-size: 14px;
+  text-align: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.footer_Gb6Az .info_d6bX9,
+.footer_Gb6Az .company_CTzVF,
+.footer_Gb6Az .product_yUhCi,
+.footer_Gb6Az .media_emy9F {
+  width: 240px;
+  vertical-
+RESP 200 https://static.pintia.cn/sparkling-daydream/35524.083a942751c08eefcd32.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[35524],{53186:(g,e,A)=>{A.d(e,{Z:()=>n});var t=A(8081),o=A.n(t),a=A(23645),i=A.n(a),s=i()(o());s.push([g.id,`.logo_iVxDs {
+  width: 6.75rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.logo_iVxDs img {
+  max-width: unset;
+  width: auto;
+  height: 2rem;
+}
+.logo_iVxDs.market_kggMw {
+  width: 5.375rem;
+}
+.logo_iVxDs.market_kggMw,
+.logo_iVxDs.home_PiFmh {
+  margin-left: 0;
+}
+@media only screen and (min-width: 768px) {
+  .logo_iVxDs {
+    width: auto;
+    margin-left: 0;
+  }
+  .logo_iVxDs.market_kggMw {
+    width: auto;
+  }
+}
+.dark .logo_iVxDs.normal_o_LCs img {
+  filter: brightness(2);
+}
+`,""]),s.locals={logo:"logo_iVxDs",market:"market_kggMw",home:"home_PiFmh",normal:"normal_o_LCs"};const n=s},5366:(g,e,A)=>{A.
+RESP 200 https://static.pintia.cn/sparkling-daydream/1368.d4d36965b1cc4937af7c.chunk.js
+  SNIPPET: (()=>{var Dl=Object.defineProperty,Al=Object.defineProperties;var Ml=Object.getOwnPropertyDescriptors;var ul=Object.getOwnPropertySymbols;var Tl=Object.prototype.hasOwnProperty,El=Object.prototype.propertyIsEnumerable;var hl=(je,Je,i)=>Je in je?Dl(je,Je,{enumerable:!0,configurable:!0,writable:!0,value:i}):je[Je]=i,Pi=(je,Je)=>{for(var i in Je||(Je={}))Tl.call(Je,i)&&hl(je,i,Je[i]);if(ul)for(var i of ul(Je))El.call(Je,i)&&hl(je,i,Je[i]);return je},Js=(je,Je)=>Al(je,Ml(Je));(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[1368],{36122:(je,Je,i)=>{"use strict";i.d(Je,{Z:()=>P});var h=i(8081),v=i.n(h),D=i(23645),C=i.n(D),y=C()(v());y.push([je.id,`.PresetDateRangePicker_panel {
+  padding: 0 22px 11px
+}
+.PresetDateRangePicker_button {
+  position: relative;
+  height: 100%;
+  tex
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611783,"organizationCount":1604,"userCount":6896825,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623743}}
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fhome&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781701368759&errcount=0&apisucc=0&apifail=0&healthy=1&stay=4233&sr=1390x912&vp=1390x912&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=bvm9nq4kiwg290zq1owIsO4s6ywe&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=Fqmktqm3i6j2y1zwenj7ev86LFvb&sampling=1&z=mqi2zne7
+  BODY: &post_res=
+RESP 200 https://pintia.cn/auth/login?redirect=%2F
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"phoneLogin":false}
+RESP 200 https://static.pintia.cn/sparkling-daydream/83844.b8ece2bde0a830db7178.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[83844],{88732:(G,D)=>{"use strict";D.byteLength=u,D.toByteArray=L,D.fromByteArray=N;for(var F=[],p=[],T=typeof Uint8Array!="undefined"?Uint8Array:Array,k="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",y=0,g=k.length;y<g;++y)F[y]=k[y],p[k.charCodeAt(y)]=y;p[45]=62,p[95]=63;function f(a){var c=a.length;if(c%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var s=a.indexOf("=");s===-1&&(s=c);var I=s===c?0:4-s%4;return[s,I]}function u(a){var c=f(a),s=c[0],I=c[1];return(s+I)*3/4-I}function d(a,c,s){return(c+s)*3/4-s}function L(a){var c,s=f(a),I=s[0],R=s[1],m=new T(d(a,I,R)),M=0,_=R>0?I-4:I,C;for(C=0;C<_;C+=4)c=p[a.charCodeAt(C)]<<18|p[a.charCodeAt(C+1)]<<12|p[a.charCodeAt(C+2)]<<6|p[
+RESP 200 https://static.pintia.cn/sparkling-daydream/94023.bd582018d8a954f99fd7.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[94023],{33487:S=>{"use strict";var u={single_source_shortest_paths:function(h,f,a){var e={},t={};t[f]=0;var r=u.PriorityQueue.make();r.push(f,0);for(var n,s,l,c,B,P,y,F,E;!r.empty();){n=r.pop(),s=n.value,c=n.cost,B=h[s]||{};for(l in B)B.hasOwnProperty(l)&&(P=B[l],y=c+P,F=t[l],E=typeof t[l]=="undefined",(E||F>y)&&(t[l]=y,r.push(l,y),e[l]=s))}if(typeof a!="undefined"&&typeof t[a]=="undefined"){var N=["Could not find a path from ",f," to ",a,"."].join("");throw new Error(N)}return e},extract_shortest_path_from_predecessor_list:function(h,f){for(var a=[],e=f,t;e;)a.push(e),t=h[e],e=h[e];return a.reverse(),a},find_path:function(h,f,a){var e=u.single_source_shortest_paths(h,f,a);return u.extract_shortest_path_from_predecess
+RESP 200 https://static.pintia.cn/sparkling-daydream/12258.1d66386b9529c0ac563f.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[12258],{49693:(r,l,t)=>{"use strict";t.d(l,{Z:()=>i});var e=t(8081),o=t.n(e),s=t(23645),a=t.n(s),n=a()(o());n.push([r.id,`.footer_Gb6Az {
+  padding: 25px 0;
+  border-top: 8px solid var(--color-primary);
+  color: hsla(0, 0%, 100%, 0.6);
+  background: var(--text-darkest);
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.footer_Gb6Az p {
+  margin: 0;
+}
+.footer_Gb6Az p,
+.footer_Gb6Az li,
+.footer_Gb6Az span {
+  margin: 0;
+  padding: 11px 0;
+  font-size: 14px;
+  text-align: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.footer_Gb6Az .info_d6bX9,
+.footer_Gb6Az .company_CTzVF,
+.footer_Gb6Az .product_yUhCi,
+.footer_Gb6Az .media_emy9F {
+  width: 240px;
+  vertical-align:
+RESP 200 https://static.pintia.cn/sparkling-daydream/61990.15c695f9055c2ffc11d3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[61990],{39980:(S,v,e)=>{e.d(v,{Z:()=>g});var t=e(8081),m=e.n(t),d=e(23645),P=e.n(d),b=e(61667),u=e.n(b),c=new URL(e(14425),e.b),n=P()(m()),x=u()(c);n.push([S.id,`.ProblemSetListItem_RbYGp {
+  position: relative;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh {
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh .icon__AvTO {
+  margin-right: 8px;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh .omsIcon_c_8NS {
+  margin-right: 8px;
+}
+.ProblemSetListItem_RbYGp .main_ddiPo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.ProblemSetListItem_RbYGp .name_eQPB6 {
+  flex: 1;
+  color: var(--color-primary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  over
+RESP 200 https://static.pintia.cn/sparkling-daydream/2850.b66a9a55498b52e38556.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[2850],{6560:(gt,ke,H)=>{H.d(ke,{Z:()=>a});function A(e){if(e.sheet)return e.sheet;for(var r=0;r<document.styleSheets.length;r++)if(document.styleSheets[r].ownerNode===e)return document.styleSheets[r]}function k(e){var r=document.createElement("style");return r.setAttribute("data-emotion",e.key),e.nonce!==void 0&&r.setAttribute("nonce",e.nonce),r.appendChild(document.createTextNode("")),r.setAttribute("data-s",""),r}var T=function(){function e(i){var u=this;this._insertTag=function(b){var O;u.tags.length===0?u.insertionPoint?O=u.insertionPoint.nextSibling:u.prepend?O=u.container.firstChild:O=u.before:O=u.tags[u.tags.length-1].nextSibling,u.container.insertBefore(b,O),u.tags.push(b)},this.isSpeedy=i.speedy=
+RESP 200 https://static.pintia.cn/sparkling-daydream/68855.c5966ec429950a55d92f.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[68855],{4077:(S,p,e)=>{e.d(p,{Z:()=>P});var s=e(8081),r=e.n(s),h=e(23645),m=e.n(h),d=m()(r());d.push([S.id,`.select_KhiWp .select__control {
+  min-height: unset;
+  border-radius: 4px;
+  box-shadow: none;
+  border-color: #ced4da;
+  color: var(--text-normal);
+  background: var(--bg-base);
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+  transition-property: border-color, box-shadow;
+}
+.select_KhiWp .select__control:hover {
+  border-color: #ced4da;
+}
+.select_KhiWp .select__control:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: rgba(10, 73, 145, 0.25) 0 0 0 2px;
+}
+.select_KhiWp .select__control--is-disabled {
+  background-color: var(--bg-light);
+}
+.select_KhiWp .s
+RESP 200 https://static.pintia.cn/sparkling-daydream/39798.39ba3666f14c0083d67d.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[39798],{19194:(B,u,t)=>{t.d(u,{Z:()=>r});var e=t(8081),d=t.n(e),i=t(23645),m=t.n(i),n=m()(d());n.push([B.id,`.BigTimeCountDown_xbcvx {
+  margin: 0 8px;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--color-ac);
+  vertical-align: middle;
+  animation: blink_kVbtE 1s infinite linear;
+}
+@keyframes blink_kVbtE {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+`,""]),n.locals={BigTimeCountDown:"BigTimeCountDown_xbcvx",blink:"blink_kVbtE"};const r=n},43036:(B,u,t)=>{t.d(u,{Z:()=>r});var e=t(8081),d=t.n(e),i=t(23645),m=t.n(i),n=m()(d());n.push([B.id,`.segmented_EtwZv a > div > div > div {
+  font-size: 0.8125rem;
+}
+`,""]),n.locals={segmented:"segmented_EtwZv"};const r=n},15037:(B,
+REQ POST https://passport.pintia.cn/api/users/sessions
+  BODY: {"password":"12345678","rememberMe":false,"phone":"+8613356677491"}
+RESP 200 https://passport.pintia.cn/api/users/sessions
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+86133******91","realName":"","banned":false,"deregistered":false},"requireMfa":false,"mfa":[],"emailLogin":false,"phoneLogin":true,"mfaUuid":""}
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fauth%2Flogin&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781701394381&errcount=0&apisucc=0&apifail=0&healthy=1&stay=25326&sr=1390x912&vp=1390x912&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=bvm9nq4kiwg290zq1owIsO4s6ywe&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=dtmg7q4Liay22pzyzqOtvOgzgqgz&sampling=1&z=mqi2zqw3
+  BODY: &post_res=
+RESP 200 https://pintia.cn/
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://static.pintia.cn/sparkling-daydream/11607.c9f31661567bbb2aeff3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[11607],{87799:(i,n,t)=>{t.d(n,{Z:()=>r});var e=t(67294),s=t(18667),_=t(69958);class r extends e.PureComponent{constructor(){super(...arguments),this.redirect=()=>{const{action:u="replace",to:o}=this.props;(0,_.I)(()=>s.default[u](o),0)}}componentDidMount(){this.redirect()}componentDidUpdate(){this.redirect()}render(){return null}}},11607:(i,n,t)=>{t.r(n),t.d(n,{default:()=>u});var e=t(85893),s=t(87799),_=t(2350),r=t(31699),d=t(20144);const u=()=>{var o;return _.isSchool?(0,d.Q)((o=r.default)==null?void 0:o.id)?(0,e.jsx)(s.Z,{to:"/problem-sets"}):(0,e.jsx)(s.Z,{to:"/auth/login"}):r.default.isAdmin||r.default.isTeacher?(0,e.jsx)(s.Z,{to:"/teach"}):r.default.studentUserLogin?(0,e.jsx)(s.Z,{to:"/exam"}):r.def
+RESP 200 https://static.pintia.cn/sparkling-daydream/86169.5d7a049261d8f24b67ea.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[86169],{73732:(O,N,$)=>{$.d(N,{Z:()=>k});function k(_,c){let s;if(c===void 0)for(const h of _)h!=null&&(s<h||s===void 0&&h>=h)&&(s=h);else{let h=-1;for(let g of _)(g=c(g,++h,_))!=null&&(s<g||s===void 0&&g>=g)&&(s=g)}return s}},30225:(O,N,$)=>{$.d(N,{Z:()=>k});function k(_,c){let s;if(c===void 0)for(const h of _)h!=null&&(s>h||s===void 0&&h>=h)&&(s=h);else{let h=-1;for(let g of _)(g=c(g,++h,_))!=null&&(s>g||s===void 0&&g>=g)&&(s=g)}return s}},20243:(O,N,$)=>{$.d(N,{ZP:()=>y,B8:()=>C});function k(e,n,f){e.prototype=n.prototype=f,f.constructor=e}function _(e,n){var f=Object.create(e.prototype);for(var d in n)f[d]=n[d];return f}function c(){}var s=.7,h=1/s,g="\\s*([+-]?\\d+)\\s*",M="\\s*([+-]?(?:\\d*\\.)?\\d+
+RESP 200 https://static.pintia.cn/sparkling-daydream/68942.ca8cff8e1b470141431c.chunk.js
+  SNIPPET: "use strict";(()=>{var Se=Object.defineProperty,Be=Object.defineProperties;var Ue=Object.getOwnPropertyDescriptors;var xe=Object.getOwnPropertySymbols;var be=Object.prototype.hasOwnProperty,we=Object.prototype.propertyIsEnumerable;var Le=(E,_,c)=>_ in E?Se(E,_,{enumerable:!0,configurable:!0,writable:!0,value:c}):E[_]=c,p=(E,_)=>{for(var c in _||(_={}))be.call(_,c)&&Le(E,c,_[c]);if(xe)for(var c of xe(_))we.call(_,c)&&Le(E,c,_[c]);return E},x=(E,_)=>Be(E,Ue(_));var y=(E,_)=>{var c={};for(var a in E)be.call(E,a)&&_.indexOf(a)<0&&(c[a]=E[a]);if(E!=null&&xe)for(var a of xe(E))_.indexOf(a)<0&&we.call(E,a)&&(c[a]=E[a]);return c};(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[68942],{92896:(E,_,c)=>{c.d(_,{Z:()=>R});var a=c(36861);const C=[["rect",{width:"18",height:"18",x:"3",
+RESP 200 https://static.pintia.cn/sparkling-daydream/52027.6557d5b0bcfd6f7adb76.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[52027],{52027:R=>{var f=function(){this.Diff_Timeout=1,this.Diff_EditCost=4,this.Match_Threshold=.5,this.Match_Distance=1e3,this.Patch_DeleteThreshold=.5,this.Patch_Margin=4,this.Match_MaxBits=32},p=-1,M=1,c=0;f.Diff=function(r,n){return[r,n]},f.prototype.diff_main=function(r,n,e,s){typeof s=="undefined"&&(this.Diff_Timeout<=0?s=Number.MAX_VALUE:s=new Date().getTime()+this.Diff_Timeout*1e3);var a=s;if(r==null||n==null)throw new Error("Null input. (diff_main)");if(r==n)return r?[new f.Diff(c,r)]:[];typeof e=="undefined"&&(e=!0);var i=e,h=this.diff_commonPrefix(r,n),t=r.substring(0,h);r=r.substring(h),n=n.substring(h),h=this.diff_commonSuffix(r,n);var l=r.substring(r.length-h);r=r.substring(0,r.length-h),n=n.substring(0
+RESP 200 https://static.pintia.cn/sparkling-daydream/53817.142af0fccdd54f95b70c.chunk.js
+  SNIPPET: "use strict";(()=>{var Kn=Math.pow;(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[53817],{89575:(De,tn,Y)=>{Y.d(tn,{ZP:()=>J});var Nt=Y(14166),jt=Y(86080),it=Y(67294),wt=Y(82023),Dt=Y(6560),ot=Y(73935),Xt=Y(99181),Ht=(0,it.forwardRef)(function(ht,H){var tt=(0,Nt.u)(ht);return it.createElement(wt.S,(0,jt.Z)({ref:H},tt))}),It=function(ht){var H=ht.nonce,tt=ht.children,Bt=ht.cacheKey,Ut=useMemo(function(){return createCache({key:Bt,nonce:H})},[Bt,H]);return React.createElement(CacheProvider,{value:Ut},tt)};const J=Ht},88056:(De,tn,Y)=>{Y.d(tn,{Z:()=>jt});function Nt(it){return function(){return it}}function jt(it,wt,Dt){var ot,Xt=Nt(.1),Ht,It;typeof it!="function"&&(it=Nt(+it)),wt==null&&(wt=0),Dt==null&&(Dt=0);function J(H){for(var tt=0,Bt=ot.length;tt<Bt;++tt){var Ut=ot[
+RESP 200 https://static.pintia.cn/sparkling-daydream/8954.25a0f429ad1f1d87ec73.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[8954],{89140:(M,f,s)=>{s.d(f,{F0:()=>c,Hp:()=>R,OL:()=>T,VW:()=>g,X8:()=>P,ce:()=>I,nS:()=>O,w0:()=>C});var E=s(13514);const C={NO_PROBLEM_STATUS:{name:"NO_PROBLEM_STATUS",ordinal:0,color:"normal"},PRIVATE:{name:"PRIVATE",ordinal:1,color:"normal"},ORGANIZATION:{name:"ORGANIZATION",ordinal:5,color:"primary"},PENDING_REVIEW:{name:"PENDING_REVIEW",ordinal:2,color:"warning"},REVIEWED:{name:"REVIEWED",ordinal:3,color:"pass"},REJECTED:{name:"REJECTED",ordinal:4,color:"danger"}},T={NO_PROBLEM_TYPE:{name:"NO_PROBLEM_TYPE",ordinal:0,isHidden:!0,scoreField:"score",icon:"true-or-false"},TRUE_OR_FALSE:{name:"TRUE_OR_FALSE",ordinal:1,icon:"true-or-false",scoreField:"score",clustered:!0,allowClone:!0,delayJudge:!0,shou
+RESP 200 https://static.pintia.cn/sparkling-daydream/10379.c4a9de64c6f162de02b3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[10379],{15554:(F,L,n)=>{n.d(L,{Z:()=>I});var t=n(8081),d=n.n(t),b=n(23645),D=n.n(b),f=D()(d());f.push([F.id,`.fillInTheBlankBody_U6tKt p {
+  margin-bottom: 0;
+}
+`,""]),f.locals={fillInTheBlankBody:"fillInTheBlankBody_U6tKt"};const I=f},9300:(F,L,n)=>{n.d(L,{Z:()=>U});var t=n(85893),d=n(67294),b=n(3542),D=n.n(b),f=n(97877),I=n(70061),W=n(11701),S=n(29924);class U extends d.PureComponent{constructor(){super(...arguments),this.defaultName=(0,b.uniqueId)()}render(){const{name:N,value:h=[],onChange:y,options:R,selectAll:c=!1,className:C,style:r,disabled:i,maxOptionsPerLine:B=1,accessory:A,labelClassName:O}=this.props,[m,v]=(0,I.Ro)(i),s=N||this.defaultName,e=`${s}-select-all`;return(0,t.jsxs)("div",{children:[
+RESP 200 https://static.pintia.cn/sparkling-daydream/20938.5e5d1d95a14673645dd3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[20938],{4077:(N,b,s)=>{s.d(b,{Z:()=>g});var d=s(8081),D=s.n(d),W=s(23645),C=s.n(W),T=C()(D());T.push([N.id,`.select_KhiWp .select__control {
+  min-height: unset;
+  border-radius: 4px;
+  box-shadow: none;
+  border-color: #ced4da;
+  color: var(--text-normal);
+  background: var(--bg-base);
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+  transition-property: border-color, box-shadow;
+}
+.select_KhiWp .select__control:hover {
+  border-color: #ced4da;
+}
+.select_KhiWp .select__control:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: rgba(10, 73, 145, 0.25) 0 0 0 2px;
+}
+.select_KhiWp .select__control--is-disabled {
+  background-color: var(--bg-light);
+}
+.select_KhiWp .s
+RESP 200 https://static.pintia.cn/sparkling-daydream/70826.a0ae20143cfb201ad3a1.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[70826],{35862:(z,D,t)=>{t.d(D,{Z:()=>E});var e=t(8081),T=t.n(e),P=t(23645),f=t.n(P),h=f()(T());h.push([z.id,`.codeDiff_dL5V2 .cm-editor {
+  border: none;
+}
+.codeDiff_dL5V2 .cm-diff-start {
+  border-top: 1px solid #88e;
+}
+.codeDiff_dL5V2 .cm-diff-between,
+.codeDiff_dL5V2 .cm-diff-between.cm-activeLine {
+  background: #eef;
+}
+.codeDiff_dL5V2 .cm-diff-end {
+  border-bottom: 1px solid #88e;
+}
+.codeDiff_dL5V2 .cm-diff-end + .cm-diff-start {
+  border-top: none;
+}
+.codeDiff_dL5V2 .cm-diff-connection {
+  fill: #eef;
+  stroke: #88e;
+  stroke-width: 1px;
+}
+`,""]),h.locals={codeDiff:"codeDiff_dL5V2"};const E=h},33162:(z,D,t)=>{t.d(D,{$b:()=>B,F9:()=>u,FA:()=>_,IX:()=>V,L4:()=>C,Mc:()=>L,NI:()=>O,Ok:()=>g,QQ:()=>x,U0
+RESP 200 https://static.pintia.cn/sparkling-daydream/67796.8a8e3f26f2d2571197dd.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[67796],{67048:(f,c,t)=>{"use strict";t.d(c,{Z:()=>h});var e=t(8081),i=t.n(e),d=t(23645),g=t.n(d),u=g()(i());u.push([f.id,`.container_HE74i {
+  container-type: inline-size;
+  container-name: --ending-problem-sets;
+}
+
+.grid_bcBCB {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@container --ending-problem-sets (width > 600px) {
+  .grid_bcBCB {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.score_vz4Kd:before {
+  --size: 0.375rem;
+  --border: 1px;
+  --padding: calc(var(--size) - var(--border));
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform: translateX(-100%);
+  width: 0.375rem;
+  width: var(--size);
+  height: 0.375rem;
+  height: var(--size);
+  background-image: radial-gra
+RESP 200 https://static.pintia.cn/sparkling-daydream/3157.c25099e67b88a62bac6a.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[3157],{56480:($,I,e)=>{e.d(I,{Z:()=>E});var t=e(8081),c=e.n(t),P=e(23645),f=e.n(P),x=f()(c());x.push([$.id,`.hintTag_yp60B {
+  display: inline-block;
+  box-sizing: border-box;
+  list-style: none;
+  border: 1px solid #d9d9d9;
+  border-radius: 0.25rem;
+  padding: 0 0.4375rem;
+  margin: 0 0.25rem;
+  font-size: 0.75rem;
+  min-height: 1.25rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.hintTag_yp60B:hover {
+  opacity: 0.85;
+}
+.themePrimary_gVY5_ {
+  color: white;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.themeSuccess_k5veu {
+  color: #52c41a;
+  background: #f6ffed;
+  border-color: #b7eb8f;
+}
+.themeWarning_Gi_Mr {
+  color: #fa8c16;
+  background: #fff7e6;
+  border-color: #ffd
+RESP 200 https://static.pintia.cn/sparkling-daydream/16577.6334a201973fb4fba06b.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[16577],{61934:(C,i,e)=>{e.d(i,{Z:()=>b});var s=e(8081),m=e.n(s),a=e(23645),n=e.n(a),d=n()(m());d.push([C.id,`.problemInfo_HVczC {
+  line-height: 1.5;
+  padding: 12px 12px;
+  background-color: var(--bg-light);
+  border-radius: 4px;
+  flex: none;
+}
+.problemInfo_HVczC.problemInfoSimple_BsrUQ {
+  min-width: 120px;
+}
+.item_YVmJd {
+  justify-content: space-between;
+}
+.problemInfo_HVczC.problemInfoSimple_BsrUQ .item_YVmJd + .item_YVmJd {
+  margin-top: 4px;
+}
+.item_YVmJd + .item_YVmJd {
+  margin-top: 8px;
+}
+.label_vdWMs {
+  margin-right: 8px;
+}
+`,""]),d.locals={problemInfo:"problemInfo_HVczC",problemInfoSimple:"problemInfoSimple_BsrUQ",item:"item_YVmJd",label:"label_vdWMs"};const b=d},47766:(C,i,e)=>{e.d(i,{$F:()
+RESP 200 https://static.pintia.cn/sparkling-daydream/19864.79a4377cd1cde5ef46c9.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[19864],{15037:(Z,M,l)=>{l.d(M,{Z:()=>_});var s=l(85893),o=l(96120),b=l.n(o),N=l(67294);class _ extends N.PureComponent{render(){const{name:j,style:i,onClick:P,className:O}=this.props;return(0,s.jsx)("svg",{"aria-hidden":"true",onClick:P,className:b()("pc-icon-raw",O),style:i,children:(0,s.jsx)("use",{xlinkHref:`#pat-${j}`})})}}},11246:(Z,M,l)=>{l.d(M,{Z:()=>i});var s=l(85893),o=l(67294),b=l(56155),N=l(97877),_=l(3542),y=l.n(_);class j extends o.PureComponent{render(){const{rows:O=6}=this.props;return(0,s.jsx)(b.Hz,{children:(0,s.jsx)(b.Ks,{children:(0,s.jsx)(b.w3,{children:(0,_.range)(0,O).map(S=>(0,s.jsx)(b.LO,{children:(0,s.jsx)(b.J_,{})},S))})})})}}class i extends o.PureComponent{render(){const{childre
+RESP 200 https://static.pintia.cn/sparkling-daydream/56627.c2ed0a219df6ae161918.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[56627],{47287:(I,v,e)=>{e.d(v,{Z:()=>a});var s=e(8081),o=e.n(s),_=e(23645),i=e.n(_),c=i()(o());c.push([I.id,`.Card {
+    border-radius: 0.5rem;
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+.Card-header {
+    display: flex;
+    flex: none;
+    align-items: center
+}
+.Card-header > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+    margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))
+}
+.Card-header {
+    padding: 1rem
+}
+.Card-header.empty {
+    padding
+RESP 200 https://static.pintia.cn/sparkling-daydream/71518.8cd22aff220ca1ba420a.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[71518],{2692:(U,h,e)=>{e.d(h,{Z:()=>b});var t=e(8081),c=e.n(t),l=e(23645),n=e.n(l),r=n()(c());r.push([U.id,`.paginationWrapper_URO_l {
+  container-type: inline-size;
+}
+@container (min-width: 500px) {
+  .paginationInner_m7kwc {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .paginationSummary_mJk8J {
+    text-align: left;
+  }
+  .paginationControls_bQwWr {
+    justify-content: flex-start;
+  }
+}
+.pageItem_NmC03 {
+  display: flex;
+  height: 2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  border-width: 1px;
+  border-color: transparent;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+  font-family: ui-monospac
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=behavior&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781701395125&sr=1390x912&vp=1390x912&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=bvm9nq4kiwg290zq1owIsO4s6ywe&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=37m47qwviym37U0jma2Lqkd3sqXg&sampling=1&z=mqi30aq7&post_res=
+  BODY: {"behavior":[{"type":"navigation","data":{"from":"https://pintia.cn/","to":"/problem-sets/dashboard"},"timestamp":1781701394972,"page":"/"}]}
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611783,"organizationCount":1604,"userCount":6896825,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623743}}
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781701417912&errcount=0&apisucc=0&apifail=0&healthy=1&stay=23149&sr=1390x912&vp=1390x912&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=bvm9nq4kiwg290zq1owIsO4s6ywe&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=37m47qwviym37U0jma2Lqkd3sqXg&sampling=1&z=mqi30aq8
+  BODY: &post_res=
+RESP 200 https://pintia.cn/problem-sets/dashboard
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611783,"organizationCount":1604,"userCount":6896825,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623743}}
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+
+============================================================
+  SESSION 2026-06-17T21:14:07.623661
+============================================================
+RESP 200 https://pintia.cn/home
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://static.pintia.cn/sparkling-daydream/main.03789c6fa657fa915c8c.js
+  SNIPPET: (()=>{(()=>{var __webpack_modules__={9257:(C,i,t)=>{"use strict";t.d(i,{Z:()=>x});var e=t(8081),l=t.n(e),s=t(23645),o=t.n(s),c=t(61667),n=t.n(c),w=new URL(t(42510),t.b),d=o()(l()),_=n()(w);d.push([C.id,`/*
+! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size a
+RESP 200 https://static.pintia.cn/sparkling-daydream/93581.f96edb49f9f324398730.js
+  SNIPPET: (()=>{var ri=Object.defineProperty;var lo=Object.getOwnPropertySymbols;var oi=Object.prototype.hasOwnProperty,ii=Object.prototype.propertyIsEnumerable;var uo=(F,l,e)=>l in F?ri(F,l,{enumerable:!0,configurable:!0,writable:!0,value:e}):F[l]=e,co=(F,l)=>{for(var e in l||(l={}))oi.call(l,e)&&uo(F,e,l[e]);if(lo)for(var e of lo(l))ii.call(l,e)&&uo(F,e,l[e]);return F};(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[93581],{48579:(F,l,e)=>{"use strict";e.d(l,{Z:()=>b});var n=e(8081),r=e.n(n),a=e(23645),o=e.n(a),h=o()(r());h.push([F.id,'.introjs-overlay{position:absolute;box-sizing:content-box;z-index:999999;opacity:0;transition:all .3s ease-out}.introjs-showElement{z-index:9999999!important}tr.introjs-showElement>td{z-index:9999999!important;position:relative}tr.introjs-showElem
+RESP 200 https://static.pintia.cn/sparkling-daydream/persistent/3rd-party.50a7cca7467f5940464c.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[28158],{64448:(d,m,t)=>{"use strict";var s=t(67294),a=t(63840);function o(e){for(var r="https://reactjs.org/docs/error-decoder.html?invariant="+e,u=1;u<arguments.length;u++)r+="&args[]="+encodeURIComponent(arguments[u]);return"Minified React error #"+e+"; visit "+r+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}var l=new Set,c={};function v(e,r){h(e,r),h(e+"Capture",r)}function h(e,r){for(c[e]=r,e=0;e<r.length;e++)l.add(r[e])}var y=!(typeof window=="undefined"||typeof window.document=="undefined"||typeof window.document.createElement=="undefined"),x=Object.prototype.hasOwnProperty,E=/^[:A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D\u037F-\
+RESP 200 https://static.pintia.cn/sparkling-daydream/67804.6fe3dceb7ee950e56336.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[67804],{79446:(_,k,w)=>{var f=w(69155),v=w(19885),e="aokcdqn3ly@e629dabd48a9933",a=function(t,i){var u;{if(i.t!=="error"||!(u=t.requestQueue[0])||u.t!=="error"||i.msg!==u.msg){if(i.t==="behavior"){var r=t.requestQueue&&t.requestQueue.length;if(r>0&&t.requestQueue[r-1].t==="behavior"){var s=i.behavior||[];t.requestQueue[r-1].behavior.concat(s)}else t.requestQueue.push(i)}else t.requestQueue.unshift(i);return t.onReady(function(){t.requestTimmer=f.delay(function(){t.clear()},t.requestQueue[0]&&t.requestQueue[0].t==="error"?3e3:-1)}),!0}u.times++}},o=function(t){return this.ver="1.8.30",this._conf=f.ext({},o.dftCon),this.sampleCache={},this.requestQueue=[],this.selfQueue=[],this.sdkFlag=!0,this.hash=f.seq(),this.resetPag
+RESP 200 https://static.pintia.cn/sparkling-daydream/78564.07b48284097ea9de11ac.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[78564],{78564:(C,F,A)=>{A.r(F),A.d(F,{default:()=>B});const B={BatchAddStatus:{name:{EXISTED:"\u5DF2\u5B58\u5728",FAIL:"\u6DFB\u52A0\u5931\u8D25",FAILED:"\u5931\u8D25",NEW:"\u65B0\u589E",PENDING:"\u5F85\u786E\u8BA4",REJECTED:"\u65E0\u6CD5\u6DFB\u52A0",SUCCEEDED:"\u6DFB\u52A0\u6210\u529F"}},BillAccountType:{name:{NONE:"\u65E0",ORGANIZATION:"\u5355\u4F4D",USER:"\u94BB\u77F3",USER_REWARD:"\u91D1\u5E01"}},UnifiedPayChargeMethod:{name:{ALIPAY:"\u652F\u4ED8\u5B9D",CHARGE_CODE:"\u5145\u503C\u7801",OFFLINE:"\u7EBF\u4E0B",UNKNOWN:"\u672A\u77E5",WXPAY:"\u5FAE\u4FE1"}},BillStatus:{name:{CLOSED:"\u5DF2\u5173\u95ED",PENDING:"\u5F85\u4ED8\u6B3E",SUCCESS:"\u5DF2\u5B8C\u6210",UNKNOWN_STATUS:"\u672A\u77E5"}},BillType:{nam
+RESP 200 https://static.pintia.cn/sparkling-daydream/92406.49286a22015edb2d29ba.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[92406],{92406:(E,u,e)=>{e.r(u),e.d(u,{default:()=>F});const F={PeerReviewDetail:{score:"\u8BC4\u5206",judgeDetail:"\u8BC4\u5206\u8BE6\u60C5",comment:"\u8BC4\u8BED",isIllegal:"\u662F\u5426\u8FDD\u89C4",illegalityDetail:"\u8FDD\u89C4\u8BE6\u60C5"},Bill:{account:"\u4EA4\u6613\u8D26\u6237",amount:"\u91D1\u989D",chargeCode:"\u5145\u503C\u4EE3\u7801",unfinishedResponse:"\u7B2C\u4E09\u65B9\u652F\u4ED8\u57FA\u7840\u4FE1\u606F",createAt:"\u4EA4\u6613\u65F6\u95F4",description:"\u63CF\u8FF0",discountType:"\u4F18\u60E0\u7C7B\u578B",id:"ID",objectPrice:"\u5355\u4EF7",oldBalance:"\u4F59\u989D",operatorUserId:"\u64CD\u4F5C\u4EBA",purchaseObject:"\u652F\u4ED8\u5BF9\u8C61",rewardRecord:"\u5956\u52B1\u8BB0\u5F55",status:"\
+RESP 200 https://static.pintia.cn/sparkling-daydream/31322.739ffde6ac83f6a92935.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[31322],{31322:(n,E,B)=>{B.r(E),B.d(E,{default:()=>t});const t={common:{action:"\u64CD\u4F5C",add:"\u65B0\u589E",all:"\u5168\u90E8",cancel:"\u53D6\u6D88",collapse:"\u6536\u8D77",confirm:"\u786E\u8BA4",create:"\u521B\u5EFA",delete:"\u5220\u9664",download:"\u4E0B\u8F7D",edit:"\u7F16\u8F91",editFn:u=>`\u7F16\u8F91${u}`,expand:"\u5C55\u5F00",false:"\u5426",notProvided:"\u672A\u63D0\u4F9B",remove:"\u79FB\u9664",save:"\u4FDD\u5B58",selectAll:"\u5168\u9009",settings:"\u8BBE\u7F6E",status:"\u72B6\u6001",submit:"\u63D0\u4EA4",true:"\u662F",update:"\u66F4\u65B0",updateFn:u=>`\u66F4\u65B0${u}`,view:"\u67E5\u770B",viewFn:u=>`\u67E5\u770B${u}`,error:"\u9519\u8BEF",warning:"\u8B66\u544A",detail:"\u8BE6\u60C5",operation:
+RESP 200 https://static.pintia.cn/sparkling-daydream/4341.ba7ea63d114092a80c19.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[4341],{4341:(o,F,t)=>{t.r(F),t.d(F,{default:()=>B});const B={components:{Assets:{Logo:{esMarket:"ES \u6559\u80B2\u8D85\u5E02",pta:"PTA \u7A0B\u5E8F\u8BBE\u8BA1\u7C7B\u5B9E\u9A8C\u8F85\u52A9\u6559\u5B66\u5E73\u53F0"}},Auth:{AuthFormContainer:{welcomeText1:"\u53EA\u9700\u4E00\u4E2A\u767E\u817E\u901A\u884C\u8BC1\u8D26\u53F7",welcomeText2:"\u5373\u53EF\u8BBF\u95EE\u767E\u817E\u6559\u80B2\u65D7\u4E0B\u6240\u6709\u4EA7\u54C1"}},Charge:{ChargeCard:{amountPayable:"\u5E94\u4ED8\u91D1\u989D",diamond:"\u94BB\u77F3",diamondUseHint1:"\u94BB\u77F3\u53EF\u4EE5\u7528\u6765\u8D2D\u4E70\u767E\u817E\u6240\u6709\u4ED8\u8D39\u670D\u52A1\u3001\u8BD5\u5377",diamondUseHint2:"\u94BB\u77F3\u4EC5\u80FD\u7528\u4E8E\u5151\u6362\u767E
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"phoneLogin":false}
+RESP 200 https://static.pintia.cn/assets/katex.min.css
+  SNIPPET: @font-face{font-family:KaTeX_AMS;font-style:normal;font-weight:400;src:url(fonts/KaTeX_AMS-Regular.woff2) format("woff2"),url(fonts/KaTeX_AMS-Regular.woff) format("woff"),url(fonts/KaTeX_AMS-Regular.ttf) format("truetype")}@font-face{font-family:KaTeX_Caligraphic;font-style:normal;font-weight:700;src:url(fonts/KaTeX_Caligraphic-Bold.woff2) format("woff2"),url(fonts/KaTeX_Caligraphic-Bold.woff) format("woff"),url(fonts/KaTeX_Caligraphic-Bold.ttf) format("truetype")}@font-face{font-family:KaTeX_Caligraphic;font-style:normal;font-weight:400;src:url(fonts/KaTeX_Caligraphic-Regular.woff2) format("woff2"),url(fonts/KaTeX_Caligraphic-Regular.woff) format("woff"),url(fonts/KaTeX_Caligraphic-Regular.ttf) format("truetype")}@font-face{font-family:KaTeX_Fraktur;font-style:normal;font-weight:700;src:u
+RESP 200 https://static.pintia.cn/assets/fonts.css
+  SNIPPET: /* This file has been uploaded to CDN and will be loaded at the beginning of index.template.html */
+/* Font files are expected to be upload to the same path as this file */
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 100 300;
+  font-display: swap;
+  src: local('JetBrains Mono Light'), url('JetBrainsMono-Light.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('JetBrains Mono Regular'), url('JetBrainsMono-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+  font-style: normal;
+  font-weight: 500 900;
+  font-display: swap;
+  src: local('JetBrains Mono Bold'), url('JetBrainsMono-Bold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JBMono';
+RESP 200 https://static.pintia.cn/sparkling-daydream/10076.9c4a28034797e8beb142.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[10076],{96326:(H,V,v)=>{"use strict";v.d(V,{fi:()=>ui});function m(t){if(t==null)return window;if(t.toString()!=="[object Window]"){var e=t.ownerDocument;return e&&e.defaultView||window}return t}function N(t){var e=m(t).Element;return t instanceof e||t instanceof Element}function y(t){var e=m(t).HTMLElement;return t instanceof e||t instanceof HTMLElement}function R(t){if(typeof ShadowRoot=="undefined")return!1;var e=m(t).ShadowRoot;return t instanceof e||t instanceof ShadowRoot}var E=Math.max,C=Math.min,S=Math.round;function B(){var t=navigator.userAgentData;return t!=null&&t.brands&&Array.isArray(t.brands)?t.brands.map(function(e){return e.brand+"/"+e.version}).join(" "):navigator.userAgent}function h(){return!/^((?!
+RESP 200 https://static.pintia.cn/sparkling-daydream/96031.1d65ba941c6b17795ff4.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[96031],{24371:(L,C,t)=>{t.d(C,{Z:()=>y});var o=t(8081),O=t.n(o),P=t(23645),E=t.n(P),v=E()(O());v.push([L.id,`.DraggingContainer_oLG87 {
+  position: fixed;
+  display: block;
+  z-index: 20;
+  left: 0;
+  top: 0;
+  pointer-events: none;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+}
+
+.dragHandle {
+  cursor: grab;
+}
+
+.dragging .dragHandle {
+  pointer-events: none;
+}
+
+body.dragging .dragarea {
+  cursor: grabbing;
+}
+
+body.dragging {
+  cursor: grabbing !important;
+}
+`,""]),v.locals={DraggingContainer:"DraggingContainer_oLG87"};const y=v},37835:(L,C,t)=>{t.d(C,{Z:()=>y});var o=t(8081),O=t.n(o),P=t(23645),E=t.n(P),v=E()(O());v.push([L.id,`.LoadingBar_iY6lY {
+  position: fixed;
+  top: 0;
+  left: 
+RESP 200 https://static.pintia.cn/sparkling-daydream/2823.3cdcf8fad31f60c772f8.chunk.js
+  SNIPPET: "use strict";(()=>{var dr=Object.defineProperty,pr=Object.defineProperties;var mr=Object.getOwnPropertyDescriptors;var nn=Object.getOwnPropertySymbols;var Pn=Object.prototype.hasOwnProperty,Sn=Object.prototype.propertyIsEnumerable;var On=pe=>{throw TypeError(pe)};var Rn=(pe,Q,i)=>Q in pe?dr(pe,Q,{enumerable:!0,configurable:!0,writable:!0,value:i}):pe[Q]=i,E=(pe,Q)=>{for(var i in Q||(Q={}))Pn.call(Q,i)&&Rn(pe,i,Q[i]);if(nn)for(var i of nn(Q))Sn.call(Q,i)&&Rn(pe,i,Q[i]);return pe},ae=(pe,Q)=>pr(pe,mr(Q));var we=(pe,Q)=>{var i={};for(var t in pe)Pn.call(pe,t)&&Q.indexOf(t)<0&&(i[t]=pe[t]);if(pe!=null&&nn)for(var t of nn(pe))Q.indexOf(t)<0&&Sn.call(pe,t)&&(i[t]=pe[t]);return i};var hr=(pe,Q)=>()=>(Q||pe((Q={exports:{}}).exports,Q),Q.exports);var An=(pe,Q,i)=>Q.has(pe)||On("Cannot "+i);var at=(
+RESP 200 https://static.pintia.cn/sparkling-daydream/57510.dac6f1a23916828fcf12.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[57510],{57510:(Tn,St,Rt)=>{Rt.d(St,{Z:()=>Yt});const{entries:Ue,setPrototypeOf:Fe,isFrozen:bt,getPrototypeOf:Ot,getOwnPropertyDescriptor:yt}=Object;let{freeze:g,seal:y,create:me}=Object,{apply:pe,construct:de}=typeof Reflect!="undefined"&&Reflect;g||(g=function(o){return o}),y||(y=function(o){return o}),pe||(pe=function(o,l){for(var a=arguments.length,c=new Array(a>2?a-2:0),b=2;b<a;b++)c[b-2]=arguments[b];return o.apply(l,c)}),de||(de=function(o){for(var l=arguments.length,a=new Array(l>1?l-1:0),c=1;c<l;c++)a[c-1]=arguments[c];return new o(...a)});const ee=A(Array.prototype.forEach),Lt=A(Array.prototype.lastIndexOf),He=A(Array.prototype.pop),B=A(Array.prototype.push),Dt=A(Array.prototype.splice),te=A(Stri
+RESP 200 https://static.pintia.cn/sparkling-daydream/85402.0fd32e1560ab2ad8c1b5.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[85402],{61053:(ft,B,v)=>{"use strict";v.d(B,{Z:()=>z});var H=v(8081),it=v.n(H),nt=v(23645),K=v.n(nt),j=v(61667),Z=v.n(j),rt=new URL(v(86527),v.b),P=K()(it()),I=Z()(rt);P.push([ft.id,`/*!
+ * Viewer.js v1.7.1
+ * https://fengyuanchen.github.io/viewerjs
+ *
+ * Copyright 2015-present Chen Fengyuan
+ * Released under the MIT license
+ *
+ * Date: 2020-09-29T13:45:16.438Z
+ */
+
+.viewer-zoom-in::before,
+.viewer-zoom-out::before,
+.viewer-one-to-one::before,
+.viewer-reset::before,
+.viewer-prev::before,
+.viewer-play::before,
+.viewer-next::before,
+.viewer-rotate-left::before,
+.viewer-rotate-right::before,
+.viewer-flip-horizontal::before,
+.viewer-flip-vertical::before,
+.viewer-fullscreen::before,
+.viewer-fullscreen-exit::before,
+.viewe
+RESP 200 https://static.pintia.cn/sparkling-daydream/35524.083a942751c08eefcd32.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[35524],{53186:(g,e,A)=>{A.d(e,{Z:()=>n});var t=A(8081),o=A.n(t),a=A(23645),i=A.n(a),s=i()(o());s.push([g.id,`.logo_iVxDs {
+  width: 6.75rem;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.logo_iVxDs img {
+  max-width: unset;
+  width: auto;
+  height: 2rem;
+}
+.logo_iVxDs.market_kggMw {
+  width: 5.375rem;
+}
+.logo_iVxDs.market_kggMw,
+.logo_iVxDs.home_PiFmh {
+  margin-left: 0;
+}
+@media only screen and (min-width: 768px) {
+  .logo_iVxDs {
+    width: auto;
+    margin-left: 0;
+  }
+  .logo_iVxDs.market_kggMw {
+    width: auto;
+  }
+}
+.dark .logo_iVxDs.normal_o_LCs img {
+  filter: brightness(2);
+}
+`,""]),s.locals={logo:"logo_iVxDs",market:"market_kggMw",home:"home_PiFmh",normal:"normal_o_LCs"};const n=s},5366:(g,e,A)=>{A.
+RESP 200 https://static.pintia.cn/sparkling-daydream/6175.2dc7343e8c8dc4efa951.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[6175],{41650:(D,x,e)=>{e.d(x,{A:()=>N,w:()=>h});var t=e(58707);const h=(0,t.createAPI)({zone:"sparkling-daydream",service:"Notification",name:"ListNotifications",method:"GET",type:"QUERY",path:"/api/notifications",queries:["filter","page","limit","orderBy","asc"]}),N=(0,t.createAPI)({zone:"sparkling-daydream",service:"Notification",name:"ReadNotifications",method:"POST",type:"MUTATE",path:"/api/notifications/read",body:["notificationIds","all"]})},60101:(D,x,e)=>{e.d(x,{ZP:()=>P});var t=e(85893),h=e(90829),N=e(78349),c=e(78740),g=e(59144),v=e(96120),U=e.n(v),B=e(67294),M=e(70061);const p=({alt:s})=>(0,t.jsx)("img",{className:"default",src:h,alt:s});class A extends B.PureComponent{render(){const{src:d,alt:
+RESP 200 https://static.pintia.cn/sparkling-daydream/81648.d92c0714cc1271665b54.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[81648],{62878:(S,w,r)=>{r.d(w,{Z:()=>L});var e=r(85893),g=r(78349),l=r(35880),M=r(38740),E=r(97877),B=r(70061),u=r(67294);const{Button:R}=l,{DropdownMenu:T,DropdownMenuGroup:N,DropdownMenuContent:y,DropdownMenuItem:C,DropdownMenuTrigger:U,DropdownMenuSeparator:j,DropdownMenuSub:i,DropdownMenuSubContent:_,DropdownMenuSubTrigger:c,DropdownMenuLabel:b}=M,I=K=>K.every(p=>p.icon);class L extends u.PureComponent{constructor(){super(...arguments),this.renderMenuItem=(p,P)=>{if(p.type==="group"){const t=p.items||[],d=I(t);return(0,e.jsxs)(N,{children:[p.label&&(0,e.jsx)(b,{className:p.className,children:p.label}),t.map((v,h)=>(0,e.jsx)(u.Fragment,{children:this.renderMenuItem(v,d)},h))]})}const[D,n]=(0,B.Ro)(p.di
+RESP 200 https://static.pintia.cn/sparkling-daydream/18528.ea7657b759c02f87a883.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[18528],{2692:(R,b,t)=>{t.d(b,{Z:()=>E});var n=t(8081),f=t.n(n),v=t(23645),p=t.n(v),o=p()(f());o.push([R.id,`.paginationWrapper_URO_l {
+  container-type: inline-size;
+}
+@container (min-width: 500px) {
+  .paginationInner_m7kwc {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .paginationSummary_mJk8J {
+    text-align: left;
+  }
+  .paginationControls_bQwWr {
+    justify-content: flex-start;
+  }
+}
+.pageItem_NmC03 {
+  display: flex;
+  height: 2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  border-width: 1px;
+  border-color: transparent;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+  font-family: ui-monospac
+RESP 200 https://static.pintia.cn/sparkling-daydream/89999.3250d2ddcb8473c588f2.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[89999,89026],{49693:(b,u,t)=>{t.d(u,{Z:()=>r});var n=t(8081),m=t.n(n),o=t(23645),l=t.n(o),e=l()(m());e.push([b.id,`.footer_Gb6Az {
+  padding: 25px 0;
+  border-top: 8px solid var(--color-primary);
+  color: hsla(0, 0%, 100%, 0.6);
+  background: var(--text-darkest);
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.footer_Gb6Az p {
+  margin: 0;
+}
+.footer_Gb6Az p,
+.footer_Gb6Az li,
+.footer_Gb6Az span {
+  margin: 0;
+  padding: 11px 0;
+  font-size: 14px;
+  text-align: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.footer_Gb6Az .info_d6bX9,
+.footer_Gb6Az .company_CTzVF,
+.footer_Gb6Az .product_yUhCi,
+.footer_Gb6Az .media_emy9F {
+  width: 240px;
+  vertical-
+RESP 200 https://static.pintia.cn/sparkling-daydream/69856.08ad1323436ffd9cd04f.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[69856],{88467:(re,U,e)=>{"use strict";e.d(U,{Z:()=>R});var a=e(8081),D=e.n(a),S=e(23645),B=e.n(S),E=B()(D());E.push([re.id,`@keyframes fadeIn_E6kBa {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.codeEditor_CHvdZ {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.codeEditor_CHvdZ .cm-editor {
+  flex-grow: 1;
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  border: 1px solid var(--border-all);
+  line-height: 1.75;
+  z-index: 0;
+}
+.codeEditor_CHvdZ .cm-editor.cm-focused,
+.codeEditor_CHvdZ .cm-editor:focus {
+  outline: none;
+}
+.codeEditor_CHvdZ .cm-content {
+  padding: 0.5rem 0;
+}
+.codeEditor_CHvdZ .cm-line {
+  padding-left: 0.5rem;
+}
+.codeEditor_CHvdZ .cm-scroller {
+RESP 200 https://static.pintia.cn/sparkling-daydream/1368.d4d36965b1cc4937af7c.chunk.js
+  SNIPPET: (()=>{var Dl=Object.defineProperty,Al=Object.defineProperties;var Ml=Object.getOwnPropertyDescriptors;var ul=Object.getOwnPropertySymbols;var Tl=Object.prototype.hasOwnProperty,El=Object.prototype.propertyIsEnumerable;var hl=(je,Je,i)=>Je in je?Dl(je,Je,{enumerable:!0,configurable:!0,writable:!0,value:i}):je[Je]=i,Pi=(je,Je)=>{for(var i in Je||(Je={}))Tl.call(Je,i)&&hl(je,i,Je[i]);if(ul)for(var i of ul(Je))El.call(Je,i)&&hl(je,i,Je[i]);return je},Js=(je,Je)=>Al(je,Ml(Je));(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[1368],{36122:(je,Je,i)=>{"use strict";i.d(Je,{Z:()=>P});var h=i(8081),v=i.n(h),D=i(23645),C=i.n(D),y=C()(v());y.push([je.id,`.PresetDateRangePicker_panel {
+  padding: 0 22px 11px
+}
+.PresetDateRangePicker_button {
+  position: relative;
+  height: 100%;
+  tex
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896831,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623749}}
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fhome&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702058115&errcount=0&apisucc=0&apifail=0&healthy=1&stay=8081&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=CzmRCq6aigm38pepacbXcjX2vn1m&sampling=1&z=mqi3ecc4
+  BODY: &post_res=
+RESP 200 https://pintia.cn/auth/login?redirect=%2F
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"phoneLogin":false}
+RESP 200 https://static.pintia.cn/sparkling-daydream/2850.b66a9a55498b52e38556.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[2850],{6560:(gt,ke,H)=>{H.d(ke,{Z:()=>a});function A(e){if(e.sheet)return e.sheet;for(var r=0;r<document.styleSheets.length;r++)if(document.styleSheets[r].ownerNode===e)return document.styleSheets[r]}function k(e){var r=document.createElement("style");return r.setAttribute("data-emotion",e.key),e.nonce!==void 0&&r.setAttribute("nonce",e.nonce),r.appendChild(document.createTextNode("")),r.setAttribute("data-s",""),r}var T=function(){function e(i){var u=this;this._insertTag=function(b){var O;u.tags.length===0?u.insertionPoint?O=u.insertionPoint.nextSibling:u.prepend?O=u.container.firstChild:O=u.before:O=u.tags[u.tags.length-1].nextSibling,u.container.insertBefore(b,O),u.tags.push(b)},this.isSpeedy=i.speedy=
+RESP 200 https://static.pintia.cn/sparkling-daydream/94023.bd582018d8a954f99fd7.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[94023],{33487:S=>{"use strict";var u={single_source_shortest_paths:function(h,f,a){var e={},t={};t[f]=0;var r=u.PriorityQueue.make();r.push(f,0);for(var n,s,l,c,B,P,y,F,E;!r.empty();){n=r.pop(),s=n.value,c=n.cost,B=h[s]||{};for(l in B)B.hasOwnProperty(l)&&(P=B[l],y=c+P,F=t[l],E=typeof t[l]=="undefined",(E||F>y)&&(t[l]=y,r.push(l,y),e[l]=s))}if(typeof a!="undefined"&&typeof t[a]=="undefined"){var N=["Could not find a path from ",f," to ",a,"."].join("");throw new Error(N)}return e},extract_shortest_path_from_predecessor_list:function(h,f){for(var a=[],e=f,t;e;)a.push(e),t=h[e],e=h[e];return a.reverse(),a},find_path:function(h,f,a){var e=u.single_source_shortest_paths(h,f,a);return u.extract_shortest_path_from_predecess
+RESP 200 https://static.pintia.cn/sparkling-daydream/83844.b8ece2bde0a830db7178.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[83844],{88732:(G,D)=>{"use strict";D.byteLength=u,D.toByteArray=L,D.fromByteArray=N;for(var F=[],p=[],T=typeof Uint8Array!="undefined"?Uint8Array:Array,k="ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/",y=0,g=k.length;y<g;++y)F[y]=k[y],p[k.charCodeAt(y)]=y;p[45]=62,p[95]=63;function f(a){var c=a.length;if(c%4>0)throw new Error("Invalid string. Length must be a multiple of 4");var s=a.indexOf("=");s===-1&&(s=c);var I=s===c?0:4-s%4;return[s,I]}function u(a){var c=f(a),s=c[0],I=c[1];return(s+I)*3/4-I}function d(a,c,s){return(c+s)*3/4-s}function L(a){var c,s=f(a),I=s[0],R=s[1],m=new T(d(a,I,R)),M=0,_=R>0?I-4:I,C;for(C=0;C<_;C+=4)c=p[a.charCodeAt(C)]<<18|p[a.charCodeAt(C+1)]<<12|p[a.charCodeAt(C+2)]<<6|p[
+RESP 200 https://static.pintia.cn/sparkling-daydream/68855.c5966ec429950a55d92f.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[68855],{4077:(S,p,e)=>{e.d(p,{Z:()=>P});var s=e(8081),r=e.n(s),h=e(23645),m=e.n(h),d=m()(r());d.push([S.id,`.select_KhiWp .select__control {
+  min-height: unset;
+  border-radius: 4px;
+  box-shadow: none;
+  border-color: #ced4da;
+  color: var(--text-normal);
+  background: var(--bg-base);
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+  transition-property: border-color, box-shadow;
+}
+.select_KhiWp .select__control:hover {
+  border-color: #ced4da;
+}
+.select_KhiWp .select__control:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: rgba(10, 73, 145, 0.25) 0 0 0 2px;
+}
+.select_KhiWp .select__control--is-disabled {
+  background-color: var(--bg-light);
+}
+.select_KhiWp .s
+RESP 200 https://static.pintia.cn/sparkling-daydream/61990.15c695f9055c2ffc11d3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[61990],{39980:(S,v,e)=>{e.d(v,{Z:()=>g});var t=e(8081),m=e.n(t),d=e(23645),P=e.n(d),b=e(61667),u=e.n(b),c=new URL(e(14425),e.b),n=P()(m()),x=u()(c);n.push([S.id,`.ProblemSetListItem_RbYGp {
+  position: relative;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh {
+  border-radius: 4px;
+  padding: 8px 12px;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh .icon__AvTO {
+  margin-right: 8px;
+}
+.ProblemSetListItem_RbYGp .body_qpGVh .omsIcon_c_8NS {
+  margin-right: 8px;
+}
+.ProblemSetListItem_RbYGp .main_ddiPo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.ProblemSetListItem_RbYGp .name_eQPB6 {
+  flex: 1;
+  color: var(--color-primary);
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  over
+RESP 200 https://static.pintia.cn/sparkling-daydream/12258.1d66386b9529c0ac563f.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[12258],{49693:(r,l,t)=>{"use strict";t.d(l,{Z:()=>i});var e=t(8081),o=t.n(e),s=t(23645),a=t.n(s),n=a()(o());n.push([r.id,`.footer_Gb6Az {
+  padding: 25px 0;
+  border-top: 8px solid var(--color-primary);
+  color: hsla(0, 0%, 100%, 0.6);
+  background: var(--text-darkest);
+  text-align: center;
+  white-space: nowrap;
+  box-sizing: border-box;
+}
+.footer_Gb6Az p {
+  margin: 0;
+}
+.footer_Gb6Az p,
+.footer_Gb6Az li,
+.footer_Gb6Az span {
+  margin: 0;
+  padding: 11px 0;
+  font-size: 14px;
+  text-align: center;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.footer_Gb6Az .info_d6bX9,
+.footer_Gb6Az .company_CTzVF,
+.footer_Gb6Az .product_yUhCi,
+.footer_Gb6Az .media_emy9F {
+  width: 240px;
+  vertical-align:
+RESP 200 https://static.pintia.cn/sparkling-daydream/39798.39ba3666f14c0083d67d.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[39798],{19194:(B,u,t)=>{t.d(u,{Z:()=>r});var e=t(8081),d=t.n(e),i=t(23645),m=t.n(i),n=m()(d());n.push([B.id,`.BigTimeCountDown_xbcvx {
+  margin: 0 8px;
+  font-size: 30px;
+  line-height: 1;
+  font-weight: 600;
+  color: var(--color-ac);
+  vertical-align: middle;
+  animation: blink_kVbtE 1s infinite linear;
+}
+@keyframes blink_kVbtE {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+`,""]),n.locals={BigTimeCountDown:"BigTimeCountDown_xbcvx",blink:"blink_kVbtE"};const r=n},43036:(B,u,t)=>{t.d(u,{Z:()=>r});var e=t(8081),d=t.n(e),i=t(23645),m=t.n(i),n=m()(d());n.push([B.id,`.segmented_EtwZv a > div > div > div {
+  font-size: 0.8125rem;
+}
+`,""]),n.locals={segmented:"segmented_EtwZv"};const r=n},15037:(B,
+REQ POST https://passport.pintia.cn/api/users/sessions
+  BODY: {"password":"12345678","rememberMe":false,"phone":"+8613356677491"}
+RESP 200 https://passport.pintia.cn/api/users/sessions
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+86133******91","realName":"","banned":false,"deregistered":false},"requireMfa":false,"mfa":[],"emailLogin":false,"phoneLogin":true,"mfaUuid":""}
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fauth%2Flogin&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702060361&errcount=0&apisucc=0&apifail=0&healthy=1&stay=1928&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=CamR9qmmipC3hhe2zi6Xt20dCkw1&sampling=1&z=mqi3eith
+  BODY: &post_res=
+RESP 200 https://pintia.cn/
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://static.pintia.cn/sparkling-daydream/11607.c9f31661567bbb2aeff3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[11607],{87799:(i,n,t)=>{t.d(n,{Z:()=>r});var e=t(67294),s=t(18667),_=t(69958);class r extends e.PureComponent{constructor(){super(...arguments),this.redirect=()=>{const{action:u="replace",to:o}=this.props;(0,_.I)(()=>s.default[u](o),0)}}componentDidMount(){this.redirect()}componentDidUpdate(){this.redirect()}render(){return null}}},11607:(i,n,t)=>{t.r(n),t.d(n,{default:()=>u});var e=t(85893),s=t(87799),_=t(2350),r=t(31699),d=t(20144);const u=()=>{var o;return _.isSchool?(0,d.Q)((o=r.default)==null?void 0:o.id)?(0,e.jsx)(s.Z,{to:"/problem-sets"}):(0,e.jsx)(s.Z,{to:"/auth/login"}):r.default.isAdmin||r.default.isTeacher?(0,e.jsx)(s.Z,{to:"/teach"}):r.default.studentUserLogin?(0,e.jsx)(s.Z,{to:"/exam"}):r.def
+RESP 200 https://static.pintia.cn/sparkling-daydream/52027.6557d5b0bcfd6f7adb76.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[52027],{52027:R=>{var f=function(){this.Diff_Timeout=1,this.Diff_EditCost=4,this.Match_Threshold=.5,this.Match_Distance=1e3,this.Patch_DeleteThreshold=.5,this.Patch_Margin=4,this.Match_MaxBits=32},p=-1,M=1,c=0;f.Diff=function(r,n){return[r,n]},f.prototype.diff_main=function(r,n,e,s){typeof s=="undefined"&&(this.Diff_Timeout<=0?s=Number.MAX_VALUE:s=new Date().getTime()+this.Diff_Timeout*1e3);var a=s;if(r==null||n==null)throw new Error("Null input. (diff_main)");if(r==n)return r?[new f.Diff(c,r)]:[];typeof e=="undefined"&&(e=!0);var i=e,h=this.diff_commonPrefix(r,n),t=r.substring(0,h);r=r.substring(h),n=n.substring(h),h=this.diff_commonSuffix(r,n);var l=r.substring(r.length-h);r=r.substring(0,r.length-h),n=n.substring(0
+RESP 200 https://static.pintia.cn/sparkling-daydream/10379.c4a9de64c6f162de02b3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[10379],{15554:(F,L,n)=>{n.d(L,{Z:()=>I});var t=n(8081),d=n.n(t),b=n(23645),D=n.n(b),f=D()(d());f.push([F.id,`.fillInTheBlankBody_U6tKt p {
+  margin-bottom: 0;
+}
+`,""]),f.locals={fillInTheBlankBody:"fillInTheBlankBody_U6tKt"};const I=f},9300:(F,L,n)=>{n.d(L,{Z:()=>U});var t=n(85893),d=n(67294),b=n(3542),D=n.n(b),f=n(97877),I=n(70061),W=n(11701),S=n(29924);class U extends d.PureComponent{constructor(){super(...arguments),this.defaultName=(0,b.uniqueId)()}render(){const{name:N,value:h=[],onChange:y,options:R,selectAll:c=!1,className:C,style:r,disabled:i,maxOptionsPerLine:B=1,accessory:A,labelClassName:O}=this.props,[m,v]=(0,I.Ro)(i),s=N||this.defaultName,e=`${s}-select-all`;return(0,t.jsxs)("div",{children:[
+RESP 200 https://static.pintia.cn/sparkling-daydream/86169.5d7a049261d8f24b67ea.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[86169],{73732:(O,N,$)=>{$.d(N,{Z:()=>k});function k(_,c){let s;if(c===void 0)for(const h of _)h!=null&&(s<h||s===void 0&&h>=h)&&(s=h);else{let h=-1;for(let g of _)(g=c(g,++h,_))!=null&&(s<g||s===void 0&&g>=g)&&(s=g)}return s}},30225:(O,N,$)=>{$.d(N,{Z:()=>k});function k(_,c){let s;if(c===void 0)for(const h of _)h!=null&&(s>h||s===void 0&&h>=h)&&(s=h);else{let h=-1;for(let g of _)(g=c(g,++h,_))!=null&&(s>g||s===void 0&&g>=g)&&(s=g)}return s}},20243:(O,N,$)=>{$.d(N,{ZP:()=>y,B8:()=>C});function k(e,n,f){e.prototype=n.prototype=f,f.constructor=e}function _(e,n){var f=Object.create(e.prototype);for(var d in n)f[d]=n[d];return f}function c(){}var s=.7,h=1/s,g="\\s*([+-]?\\d+)\\s*",M="\\s*([+-]?(?:\\d*\\.)?\\d+
+RESP 200 https://static.pintia.cn/sparkling-daydream/53817.142af0fccdd54f95b70c.chunk.js
+  SNIPPET: "use strict";(()=>{var Kn=Math.pow;(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[53817],{89575:(De,tn,Y)=>{Y.d(tn,{ZP:()=>J});var Nt=Y(14166),jt=Y(86080),it=Y(67294),wt=Y(82023),Dt=Y(6560),ot=Y(73935),Xt=Y(99181),Ht=(0,it.forwardRef)(function(ht,H){var tt=(0,Nt.u)(ht);return it.createElement(wt.S,(0,jt.Z)({ref:H},tt))}),It=function(ht){var H=ht.nonce,tt=ht.children,Bt=ht.cacheKey,Ut=useMemo(function(){return createCache({key:Bt,nonce:H})},[Bt,H]);return React.createElement(CacheProvider,{value:Ut},tt)};const J=Ht},88056:(De,tn,Y)=>{Y.d(tn,{Z:()=>jt});function Nt(it){return function(){return it}}function jt(it,wt,Dt){var ot,Xt=Nt(.1),Ht,It;typeof it!="function"&&(it=Nt(+it)),wt==null&&(wt=0),Dt==null&&(Dt=0);function J(H){for(var tt=0,Bt=ot.length;tt<Bt;++tt){var Ut=ot[
+RESP 200 https://static.pintia.cn/sparkling-daydream/70826.a0ae20143cfb201ad3a1.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[70826],{35862:(z,D,t)=>{t.d(D,{Z:()=>E});var e=t(8081),T=t.n(e),P=t(23645),f=t.n(P),h=f()(T());h.push([z.id,`.codeDiff_dL5V2 .cm-editor {
+  border: none;
+}
+.codeDiff_dL5V2 .cm-diff-start {
+  border-top: 1px solid #88e;
+}
+.codeDiff_dL5V2 .cm-diff-between,
+.codeDiff_dL5V2 .cm-diff-between.cm-activeLine {
+  background: #eef;
+}
+.codeDiff_dL5V2 .cm-diff-end {
+  border-bottom: 1px solid #88e;
+}
+.codeDiff_dL5V2 .cm-diff-end + .cm-diff-start {
+  border-top: none;
+}
+.codeDiff_dL5V2 .cm-diff-connection {
+  fill: #eef;
+  stroke: #88e;
+  stroke-width: 1px;
+}
+`,""]),h.locals={codeDiff:"codeDiff_dL5V2"};const E=h},33162:(z,D,t)=>{t.d(D,{$b:()=>B,F9:()=>u,FA:()=>_,IX:()=>V,L4:()=>C,Mc:()=>L,NI:()=>O,Ok:()=>g,QQ:()=>x,U0
+RESP 200 https://static.pintia.cn/sparkling-daydream/3157.c25099e67b88a62bac6a.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[3157],{56480:($,I,e)=>{e.d(I,{Z:()=>E});var t=e(8081),c=e.n(t),P=e(23645),f=e.n(P),x=f()(c());x.push([$.id,`.hintTag_yp60B {
+  display: inline-block;
+  box-sizing: border-box;
+  list-style: none;
+  border: 1px solid #d9d9d9;
+  border-radius: 0.25rem;
+  padding: 0 0.4375rem;
+  margin: 0 0.25rem;
+  font-size: 0.75rem;
+  min-height: 1.25rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.hintTag_yp60B:hover {
+  opacity: 0.85;
+}
+.themePrimary_gVY5_ {
+  color: white;
+  background: var(--color-primary);
+  border-color: var(--color-primary);
+}
+.themeSuccess_k5veu {
+  color: #52c41a;
+  background: #f6ffed;
+  border-color: #b7eb8f;
+}
+.themeWarning_Gi_Mr {
+  color: #fa8c16;
+  background: #fff7e6;
+  border-color: #ffd
+RESP 200 https://static.pintia.cn/sparkling-daydream/20938.5e5d1d95a14673645dd3.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[20938],{4077:(N,b,s)=>{s.d(b,{Z:()=>g});var d=s(8081),D=s.n(d),W=s(23645),C=s.n(W),T=C()(D());T.push([N.id,`.select_KhiWp .select__control {
+  min-height: unset;
+  border-radius: 4px;
+  box-shadow: none;
+  border-color: #ced4da;
+  color: var(--text-normal);
+  background: var(--bg-base);
+  transition-timing-function: ease-in-out;
+  transition-duration: 150ms;
+  transition-property: border-color, box-shadow;
+}
+.select_KhiWp .select__control:hover {
+  border-color: #ced4da;
+}
+.select_KhiWp .select__control:focus-within {
+  border-color: var(--color-primary);
+  box-shadow: rgba(10, 73, 145, 0.25) 0 0 0 2px;
+}
+.select_KhiWp .select__control--is-disabled {
+  background-color: var(--bg-light);
+}
+.select_KhiWp .s
+RESP 200 https://static.pintia.cn/sparkling-daydream/68942.ca8cff8e1b470141431c.chunk.js
+  SNIPPET: "use strict";(()=>{var Se=Object.defineProperty,Be=Object.defineProperties;var Ue=Object.getOwnPropertyDescriptors;var xe=Object.getOwnPropertySymbols;var be=Object.prototype.hasOwnProperty,we=Object.prototype.propertyIsEnumerable;var Le=(E,_,c)=>_ in E?Se(E,_,{enumerable:!0,configurable:!0,writable:!0,value:c}):E[_]=c,p=(E,_)=>{for(var c in _||(_={}))be.call(_,c)&&Le(E,c,_[c]);if(xe)for(var c of xe(_))we.call(_,c)&&Le(E,c,_[c]);return E},x=(E,_)=>Be(E,Ue(_));var y=(E,_)=>{var c={};for(var a in E)be.call(E,a)&&_.indexOf(a)<0&&(c[a]=E[a]);if(E!=null&&xe)for(var a of xe(E))_.indexOf(a)<0&&we.call(E,a)&&(c[a]=E[a]);return c};(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[68942],{92896:(E,_,c)=>{c.d(_,{Z:()=>R});var a=c(36861);const C=[["rect",{width:"18",height:"18",x:"3",
+RESP 200 https://static.pintia.cn/sparkling-daydream/67796.8a8e3f26f2d2571197dd.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[67796],{67048:(f,c,t)=>{"use strict";t.d(c,{Z:()=>h});var e=t(8081),i=t.n(e),d=t(23645),g=t.n(d),u=g()(i());u.push([f.id,`.container_HE74i {
+  container-type: inline-size;
+  container-name: --ending-problem-sets;
+}
+
+.grid_bcBCB {
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+
+@container --ending-problem-sets (width > 600px) {
+  .grid_bcBCB {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.score_vz4Kd:before {
+  --size: 0.375rem;
+  --border: 1px;
+  --padding: calc(var(--size) - var(--border));
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  transform: translateX(-100%);
+  width: 0.375rem;
+  width: var(--size);
+  height: 0.375rem;
+  height: var(--size);
+  background-image: radial-gra
+RESP 200 https://static.pintia.cn/sparkling-daydream/19864.79a4377cd1cde5ef46c9.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[19864],{15037:(Z,M,l)=>{l.d(M,{Z:()=>_});var s=l(85893),o=l(96120),b=l.n(o),N=l(67294);class _ extends N.PureComponent{render(){const{name:j,style:i,onClick:P,className:O}=this.props;return(0,s.jsx)("svg",{"aria-hidden":"true",onClick:P,className:b()("pc-icon-raw",O),style:i,children:(0,s.jsx)("use",{xlinkHref:`#pat-${j}`})})}}},11246:(Z,M,l)=>{l.d(M,{Z:()=>i});var s=l(85893),o=l(67294),b=l(56155),N=l(97877),_=l(3542),y=l.n(_);class j extends o.PureComponent{render(){const{rows:O=6}=this.props;return(0,s.jsx)(b.Hz,{children:(0,s.jsx)(b.Ks,{children:(0,s.jsx)(b.w3,{children:(0,_.range)(0,O).map(S=>(0,s.jsx)(b.LO,{children:(0,s.jsx)(b.J_,{})},S))})})})}}class i extends o.PureComponent{render(){const{childre
+RESP 200 https://static.pintia.cn/sparkling-daydream/56627.c2ed0a219df6ae161918.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[56627],{47287:(I,v,e)=>{e.d(v,{Z:()=>a});var s=e(8081),o=e.n(s),_=e(23645),i=e.n(_),c=i()(o());c.push([I.id,`.Card {
+    border-radius: 0.5rem;
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+.Card-header {
+    display: flex;
+    flex: none;
+    align-items: center
+}
+.Card-header > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+    margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))
+}
+.Card-header {
+    padding: 1rem
+}
+.Card-header.empty {
+    padding
+RESP 200 https://static.pintia.cn/sparkling-daydream/16577.6334a201973fb4fba06b.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[16577],{61934:(C,i,e)=>{e.d(i,{Z:()=>b});var s=e(8081),m=e.n(s),a=e(23645),n=e.n(a),d=n()(m());d.push([C.id,`.problemInfo_HVczC {
+  line-height: 1.5;
+  padding: 12px 12px;
+  background-color: var(--bg-light);
+  border-radius: 4px;
+  flex: none;
+}
+.problemInfo_HVczC.problemInfoSimple_BsrUQ {
+  min-width: 120px;
+}
+.item_YVmJd {
+  justify-content: space-between;
+}
+.problemInfo_HVczC.problemInfoSimple_BsrUQ .item_YVmJd + .item_YVmJd {
+  margin-top: 4px;
+}
+.item_YVmJd + .item_YVmJd {
+  margin-top: 8px;
+}
+.label_vdWMs {
+  margin-right: 8px;
+}
+`,""]),d.locals={problemInfo:"problemInfo_HVczC",problemInfoSimple:"problemInfoSimple_BsrUQ",item:"item_YVmJd",label:"label_vdWMs"};const b=d},47766:(C,i,e)=>{e.d(i,{$F:()
+RESP 200 https://static.pintia.cn/sparkling-daydream/8954.25a0f429ad1f1d87ec73.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[8954],{89140:(M,f,s)=>{s.d(f,{F0:()=>c,Hp:()=>R,OL:()=>T,VW:()=>g,X8:()=>P,ce:()=>I,nS:()=>O,w0:()=>C});var E=s(13514);const C={NO_PROBLEM_STATUS:{name:"NO_PROBLEM_STATUS",ordinal:0,color:"normal"},PRIVATE:{name:"PRIVATE",ordinal:1,color:"normal"},ORGANIZATION:{name:"ORGANIZATION",ordinal:5,color:"primary"},PENDING_REVIEW:{name:"PENDING_REVIEW",ordinal:2,color:"warning"},REVIEWED:{name:"REVIEWED",ordinal:3,color:"pass"},REJECTED:{name:"REJECTED",ordinal:4,color:"danger"}},T={NO_PROBLEM_TYPE:{name:"NO_PROBLEM_TYPE",ordinal:0,isHidden:!0,scoreField:"score",icon:"true-or-false"},TRUE_OR_FALSE:{name:"TRUE_OR_FALSE",ordinal:1,icon:"true-or-false",scoreField:"score",clustered:!0,allowClone:!0,delayJudge:!0,shou
+RESP 200 https://static.pintia.cn/sparkling-daydream/71518.8cd22aff220ca1ba420a.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[71518],{2692:(U,h,e)=>{e.d(h,{Z:()=>b});var t=e(8081),c=e.n(t),l=e(23645),n=e.n(l),r=n()(c());r.push([U.id,`.paginationWrapper_URO_l {
+  container-type: inline-size;
+}
+@container (min-width: 500px) {
+  .paginationInner_m7kwc {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .paginationSummary_mJk8J {
+    text-align: left;
+  }
+  .paginationControls_bQwWr {
+    justify-content: flex-start;
+  }
+}
+.pageItem_NmC03 {
+  display: flex;
+  height: 2rem;
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.25rem;
+  border-width: 1px;
+  border-color: transparent;
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+  font-family: ui-monospac
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=behavior&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702061023&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=s2mdpqRFi0p3qUejOk4akt1oFjCh&sampling=1&z=mqi3ekks&post_res=
+  BODY: {"behavior":[{"type":"navigation","data":{"from":"https://pintia.cn/","to":"/problem-sets/dashboard"},"timestamp":1781702060885,"page":"/"}]}
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896831,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623749}}
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702067479&errcount=0&apisucc=0&apifail=0&healthy=1&stay=6767&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=s2mdpqRFi0p3qUejOk4akt1oFjCh&sampling=1&z=mqi3ekkt
+  BODY: &post_res=
+RESP 200 https://pintia.cn/problem-sets/active?sortBy=END_AT_ASC
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://static.pintia.cn/sparkling-daydream/81994.a1048696aaa606b50655.chunk.js
+  SNIPPET: "use strict";(()=>{var U=Object.defineProperty;var R=Object.getOwnPropertySymbols;var N=Object.prototype.hasOwnProperty,K=Object.prototype.propertyIsEnumerable;var L=(f,p,s)=>p in f?U(f,p,{enumerable:!0,configurable:!0,writable:!0,value:s}):f[p]=s,w=(f,p)=>{for(var s in p||(p={}))N.call(p,s)&&L(f,s,p[s]);if(R)for(var s of R(p))K.call(p,s)&&L(f,s,p[s]);return f};var D=(f,p,s)=>L(f,typeof p!="symbol"?p+"":p,s);(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[81994],{81339:(f,p,s)=>{s.d(p,{Z:()=>u});var n=s(85893),v=s(65202),g=s(3542),O=s.n(g),E=s(67294),P=s(97877);class u extends E.PureComponent{constructor(){super(...arguments),this.ref=E.createRef(),this.lenis=null,this.handleResize=(0,g.debounce)(()=>this.scrollSelectionIntoView(),500),this.handleScroll=()=>{const{onScro
+RESP 200 https://static.pintia.cn/sparkling-daydream/60067.2faa373221cac9418011.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[60067],{60067:(p,d,t)=>{t.r(d),t.d(d,{default:()=>A});var s=t(85893),m=t(48994),c=t(66812),i=t.n(c),x=t(50003),h=t(29872),f=t(80059),n=t(87033),g=t(67294),y=t(60090),S=t(87734);const j=30;class P extends g.PureComponent{render(){const{page:r,keyword:e,sortBy:l,orderBy:a,asc:o,endAtAfter:B}=this.props;return(0,s.jsxs)("div",{className:"h-full flex flex-col",children:[(0,s.jsx)("div",{className:"bg-bg-base bd-bottom-1",children:(0,s.jsx)(n.Z,{className:"py-0 px-0 md:px-4 md:py-0",size:"md",children:(0,s.jsx)(y.Z,{activeTab:"active",sortBy:l,keyword:e})})}),(0,s.jsx)(f.Z,{resolveUrl:h.Y_.getUrl({limit:j,filter:{nameKeyword:e,endAtAfter:B},page:r,orderBy:a,asc:o}),children:({problemSets:N,total:C,homeworkByPr
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&page=0&limit=30&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://static.pintia.cn/sparkling-daydream/44531.6abdd6502d21fffe8937.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[44531],{85547:(v,l,t)=>{t.d(l,{Eb:()=>p,GZ:()=>a,JC:()=>S,V$:()=>P,ch:()=>c,kT:()=>i,oI:()=>o,r7:()=>d});var e=t(58707);const o=(0,e.createAPI)({zone:"sparkling-daydream",service:"Favorite",name:"AddOrUpdateFavorite",method:"POST",type:"MUTATE",path:"/api/favorite",body:["id","name","description"]}),p=(0,e.createAPI)({zone:"sparkling-daydream",service:"Favorite",name:"AddProblemSetsToFavorite",method:"POST",type:"MUTATE",path:"/api/favorite/{favorite_id}/problem-sets",pathVariables:["favoriteId"],body:["problemSetIds"]}),d=(0,e.createAPI)({zone:"sparkling-daydream",service:"Favorite",name:"DeleteFavorite",method:"DELETE",type:"MUTATE",path:"/api/favorite/{favorite_id}",pathVariables:["favoriteId"]}),n=(0,
+RESP 200 https://static.pintia.cn/sparkling-daydream/11029.617ced0a5772f35ada7f.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[11029],{51244:(G,E,r)=>{r.d(E,{Z:()=>S});var e=r(8081),t=r.n(e),d=r(23645),p=r.n(d),m=p()(t());m.push([G.id,`.backgroundColors_Li5X3.color-primary_salBh {
+  background-color: var(--color-primary);
+}
+.backgroundColors_Li5X3.color-pass_QxaW7 {
+  background-color: var(--color-pass);
+}
+.backgroundColors_Li5X3.color-danger_DXl8q {
+  background-color: var(--color-danger);
+}
+.backgroundColors_Li5X3.color-warning_JdLiq {
+  background-color: var(--color-warning);
+}
+.backgroundColors_Li5X3.color-ac_T0Ry2 {
+  background-color: var(--color-ac);
+}
+.backgroundColors_Li5X3.color-wa_QwMKw {
+  background-color: var(--color-wa);
+}
+.colors_Sdf97.color-primary_salBh {
+  color: var(--color-primary);
+}
+.colors_Sdf97.color-pass
+RESP 200 https://static.pintia.cn/sparkling-daydream/5313.af1bf61715769947bca8.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[5313],{47287:(C,r,e)=>{e.d(r,{Z:()=>d});var t=e(8081),n=e.n(t),l=e(23645),a=e.n(l),i=a()(n());i.push([C.id,`.Card {
+    border-radius: 0.5rem;
+    --tw-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --tw-shadow-colored: 0 1px 2px 0 var(--tw-shadow-color);
+    box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)
+}
+.Card-header {
+    display: flex;
+    flex: none;
+    align-items: center
+}
+.Card-header > :not([hidden]) ~ :not([hidden]) {
+    --tw-space-x-reverse: 0;
+    margin-right: calc(0.5rem * var(--tw-space-x-reverse));
+    margin-left: calc(0.5rem * calc(1 - var(--tw-space-x-reverse)))
+}
+.Card-header {
+    padding: 1rem
+}
+.Card-header.empty {
+    padding-
+RESP 200 https://static.pintia.cn/sparkling-daydream/10899.2470ca0e48b72ca3bd97.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[10899],{48612:(x,R,e)=>{e.d(R,{Z:()=>u});var t=e(85893),C=e(9795),A=e(67294);class u extends A.PureComponent{render(){const{value:c,className:D}=this.props;return(0,t.jsx)(C.Z,{value:c,className:D,abilities:{copy:!0},readOnly:!0,toolbar:{position:"bottom"}})}}},3485:(x,R,e)=>{e.d(R,{Z:()=>o,h:()=>d});var t=e(85893),C=e(50059),A=e(70061),u=e(67294),p=e(78349),c=e(24065),D=e(97877);class o extends u.PureComponent{render(){const{configs:O,value:S,onChange:N,className:v,disabled:g}=this.props,[f,h]=(0,A.Ro)(g);return(0,t.jsx)(C.Z,{className:"flex flex-wrap justify-center gap-4",hint:h,children:O.map(({name:i,label:n,icon:r,iconColor:_="light",description:s,disabled:P})=>{const[I,F]=(0,A.Ro)(P),b=f||I;return(0
+RESP 200 https://static.pintia.cn/sparkling-daydream/70582.1b6d0b1cafc2ab3b4b00.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[70582],{13723:(S,g,e)=>{e.d(g,{Z:()=>m});var t=e(8081),c=e.n(t),v=e(23645),d=e.n(v),h=d()(c());h.push([S.id,`.textEditable_fX_Y0 {
+  position: relative;
+}
+.textEditable_fX_Y0:focus-within {
+  border-radius: 2px;
+  outline: 2px solid var(--color-primary);
+}
+.textEditable_fX_Y0 .input_zsI1W {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.textEditable_fX_Y0 .input_zsI1W input {
+  border: none;
+  padding: 0 4px;
+  margin: 0;
+  background: var(--bg-base);
+}
+`,""]),h.locals={textEditable:"textEditable_fX_Y0",input:"input_zsI1W"};const m=h},56857:(S,g,e)=>{e.d(g,{Z:()=>o});var t=e(85893),c=e(96120),v=e.n(c),d=e(74178),h=e(67294),m=e(52460),u=e(93379),R=e.n(u),U=e(7795),O=e.n(U),I=e(90569
+RESP 200 https://static.pintia.cn/sparkling-daydream/50456.fcc7250321fdd335d365.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[50456],{19472:(L,T,s)=>{s.d(T,{Fm:()=>F,Hf:()=>v,XR:()=>p,Y9:()=>c,bq:()=>E,oA:()=>x});var e=s(58707);const E=(0,e.createAPI)({zone:"sparkling-daydream",service:"Course",name:"AddCourse",method:"POST",type:"MUTATE",path:"/api/courses",body:["name","description"]}),p=(0,e.createAPI)({zone:"sparkling-daydream",service:"Course",name:"GetCourse",method:"GET",type:"QUERY",path:"/api/courses/{course_id}",pathVariables:["courseId"]}),F=(0,e.createAPI)({zone:"sparkling-daydream",service:"Course",name:"ListCourses",method:"GET",type:"QUERY",path:"/api/courses",queries:["page","limit","orderBy","asc","filter"]}),c=(0,e.createAPI)({zone:"sparkling-daydream",service:"Course",name:"ListCoursesByCourseCollaborator",met
+RESP 403 https://pintia.cn/api/problem-sets/2051908430449762304
+  SNIPPET: {"error":{"code":"PERMISSION_DENIED","message":"无操作权限"}}
+RESP 200 https://static.pintia.cn/sparkling-daydream/56997.70891584a425ad3b4c3a.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[56997],{68398:(R,r,e)=>{e.d(r,{Mq:()=>m,NR:()=>o,Ph:()=>P,hl:()=>_,m9:()=>l,n3:()=>I,qi:()=>p,uq:()=>d});var a=e(58707);const t=(0,a.createAPI)({zone:"sparkling-daydream",service:"InsideIdentityExam",name:"GetExamLabelsAndTypes",method:"GET",type:"QUERY",path:"/api/problem-sets/{problem_set_id}/exam-problem-types",pathVariables:["problemSetId"],queries:["problemType"]}),o=(0,a.createAPI)({zone:"sparkling-daydream",service:"InsideIdentityExam",name:"GetExamProblem",method:"GET",type:"QUERY",path:"/api/problem-sets/{problem_set_id}/exam-problems/{problem_set_problem_id}",pathVariables:["problemSetId","problemSetProblemId"]}),n=(0,a.createAPI)({zone:"sparkling-daydream",service:"InsideIdentityExam",name:"Get
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/problem-sets/2051908430449762304/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:14:42.243005753Z","exam":{"id":"2061692870835372032","score":145.0,"startAt":"2026-06-02T06:14:19Z","endAt":"2026-07-04T15:59:00Z","acceptCount":14,"examConfig":{},"studentUser":{"studentNumber":"25110476005","name":"孙凤轩","id":"1978980250304086031"},"problemSetId":"2051908430449762304","userId":"1981158601165819904","ended":false,"status":"PROCESSING","resetStatus":false,"adjustAmount":0},"problemSet":{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","description":"","type":"EXERCISE","timeType":"FIXED_TIME","problemSetConfig":{"compilers":["GCC","MODERN_GCC","GXX","CLANG","CLANGXX"],"multipleChoiceMoreThanOneAnswerProblemScoringMethod":"METHOD1","scoringRule":"NORMAL","hideScoreboard":false,"hidingTime":0,"showNameInRanking":false,"hideOtherPro
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702084741&errcount=0&apisucc=0&apifail=0&healthy=1&stay=16937&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=U8mF5qydi6p3pkenpqUp1XbovdXv&sampling=1&z=mqi3eq1q
+  BODY: &post_res=
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702067804&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115616986~115938465~115938469~119392696~119392704~119456239~119456247~119534188&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Foverview&sid=1781701368&sct=1&seg=1&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=17322
+  BODY: en=page_view&_ee=1&_et=16538
+en=page_view&_ee=1&_et=177&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304
+en=page_view&_ee=1&_et=112&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview
+REQ POST https://www.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702067804&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=13&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA%29Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=3&tag_exp=115616986%7E115938465%7E115938469%7E119392696%7E119392704%7E119456239%7E119456247%7E119534188&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Foverview&sid=1781701368&sct=1&seg=1&dt=PTA+%7C+%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=17322
+  BODY: en=page_view&_ee=1&_et=16538
+en=page_view&_ee=1&_et=177&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304
+en=page_view&_ee=1&_et=112&dl=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview
+RESP 200 https://pintia.cn/problem-sets/2051908430449762304/exam/overview
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://static.pintia.cn/exam-app/main.58bf427e8a4f3c4b5c97.js
+  SNIPPET: (()=>{(()=>{"use strict";var p={},u={};function t(e){var n=u[e];if(n!==void 0)return n.exports;var r=u[e]={id:e,loaded:!1,exports:{}};return p[e].call(r.exports,r,r.exports,t),r.loaded=!0,r.exports}t.m=p,(()=>{var e=[];t.O=(n,r,a,f)=>{if(r){f=f||0;for(var o=e.length;o>0&&e[o-1][2]>f;o--)e[o]=e[o-1];e[o]=[r,a,f];return}for(var i=1/0,o=0;o<e.length;o++){for(var[r,a,f]=e[o],s=!0,c=0;c<r.length;c++)(f&!1||i>=f)&&Object.keys(t.O).every(O=>t.O[O](r[c]))?r.splice(c--,1):(s=!1,f<i&&(i=f));if(s){e.splice(o--,1);var l=a();l!==void 0&&(n=l)}}return n}})(),t.n=e=>{var n=e&&e.__esModule?()=>e.default:()=>e;return t.d(n,{a:n}),n},(()=>{var e=Object.getPrototypeOf?r=>Object.getPrototypeOf(r):r=>r.__proto__,n;t.t=function(r,a){if(a&1&&(r=this(r)),a&8||typeof r=="object"&&r&&(a&4&&r.__esModule||a&16&&typeo
+RESP 200 https://static.pintia.cn/exam-app/d699bf8a45b92e64b230.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[110],{9257:(V,v,e)=>{"use strict";e.d(v,{Z:()=>u});var t=e(8081),a=e.n(t),n=e(23645),o=e.n(n),i=o()(a());i.push([V.id,`/*
+! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orient
+RESP 200 https://static.pintia.cn/exam-app/vendor.3e1c21d8ae94ddbc73f3.chunk.js
+  SNIPPET: (()=>{var yp=Object.defineProperty,Sp=Object.defineProperties;var bp=Object.getOwnPropertyDescriptors;var Hf=Object.getOwnPropertySymbols;var Zd=Object.prototype.hasOwnProperty,Fd=Object.prototype.propertyIsEnumerable;var jd=R=>{throw TypeError(R)};var Pd=(R,v,e)=>v in R?yp(R,v,{enumerable:!0,configurable:!0,writable:!0,value:e}):R[v]=e,_n=(R,v)=>{for(var e in v||(v={}))Zd.call(v,e)&&Pd(R,e,v[e]);if(Hf)for(var e of Hf(v))Fd.call(v,e)&&Pd(R,e,v[e]);return R},xi=(R,v)=>Sp(R,bp(v));var po=(R,v)=>{var e={};for(var r in R)Zd.call(R,r)&&v.indexOf(r)<0&&(e[r]=R[r]);if(R!=null&&Hf)for(var r of Hf(R))v.indexOf(r)<0&&Fd.call(R,r)&&(e[r]=R[r]);return e};var $p=(R,v)=>()=>(v||R((v={exports:{}}).exports,v),v.exports);var Su=(R,v,e)=>Pd(R,typeof v!="symbol"?v+"":v,e),Bd=(R,v,e)=>v.has(R)||jd("Cannot "+e
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://pintia.cn/api/problem-sets/2051908430449762304/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:14:43.227835017Z","exam":{"id":"2061692870835372032","score":145.0,"startAt":"2026-06-02T06:14:19Z","endAt":"2026-07-04T15:59:00Z","acceptCount":14,"examConfig":{},"studentUser":{"studentNumber":"25110476005","name":"孙凤轩","id":"1978980250304086031"},"problemSetId":"2051908430449762304","userId":"1981158601165819904","ended":false,"status":"PROCESSING","resetStatus":false,"adjustAmount":0},"problemSet":{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","description":"","type":"EXERCISE","timeType":"FIXED_TIME","problemSetConfig":{"compilers":["GCC","MODERN_GCC","GXX","CLANG","CLANGXX"],"multipleChoiceMoreThanOneAnswerProblemScoringMethod":"METHOD1","scoringRule":"NORMAL","hideScoreboard":false,"hidingTime":0,"showNameInRanking":false,"hideOtherPro
+RESP 200 https://pintia.cn/api/problem-sets/2051908430449762304/problem-summaries
+  SNIPPET: {"summaries":{"FILL_IN_THE_BLANK_FOR_PROGRAMMING":{"total":6,"totalScore":60},"PROGRAMMING":{"total":20,"totalScore":200}}}
+RESP 200 https://pintia.cn/api/user-storage/names/answerSettings
+  SNIPPET: {"items":[]}
+RESP 200 https://pintia.cn/api/exams/2061692870835372032/problem-sets/2051908430449762304/problem-status
+  SNIPPET: {"problemStatus":[{"id":"2051908430881771520","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":1,"indexInProblemPool":1},{"id":"2051908430885965824","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":2,"indexInProblemPool":1},{"id":"2051908430885965825","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":3,"indexInProblemPool":1},{"id":"2051908430885965826","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":4,"indexInProblemPool":1},{"id":"20519084308
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2F**%2Fexam%2Foverview&tag=&release=d5d93d902da0ecb69406d9b8a233017e8790e42b&environment=prod&begin=1781702088047&errcount=0&apisucc=0&apifail=0&healthy=1&stay=2632&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=qgmbCqk9i3w3RgfyU3sRmmtv1nk4&sampling=1&z=mqi3f3mx
+  BODY: &post_res=
+RESP 200 https://pintia.cn/
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=behavior&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702088510&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=p6mFmq8hi4v3ykf8p5Itt5957m5w&sampling=1&z=mqi3f5t8&post_res=
+  BODY: {"behavior":[{"type":"navigation","data":{"from":"https://pintia.cn/","to":"/problem-sets/dashboard"},"timestamp":1781702088396,"page":"/"}]}
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896832,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623749}}
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&page=0&limit=30&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702088233&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115938465~115938469~119392696~119392704~119456239~119456247~119527019&dl=pintia.cn%2Fproblem-sets%2Fdashboard&sid=1781701368&sct=1&seg=1&dr=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=5356
+  BODY: en=page_view&_ee=1&_et=157
+en=page_view&_ee=1&_et=2144&dl=pintia.cn%2Fproblem-sets%2Factive
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=behavior&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702107974&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=p6mFmq8hi4v3ykf8p5Itt5957m5w&sampling=1&z=mqi3f5ta&post_res=
+  BODY: {"behavior":[{"type":"navigation","data":{"from":"/problem-sets/dashboard","to":"/problem-sets/active?sortBy=END_AT_ASC"},"timestamp":1781702090541,"page":"/problem-sets/dashboard"},{"type":"ui.click","data":{"message":"div%23.pc-text-raw.text-sm.ellipsis"},"timestamp":1781702090552,"page":"/problem-sets/active"},{"type":"navigation","data":{"from":"/problem-sets/active?sortBy=END_AT_ASC","to":"https://pintia.cn/problem-sets/dashboard"},"timestamp":1781702107962,"page":"/problem-sets/dashboard"}
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896832,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623750}}
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702111245&errcount=0&apisucc=0&apifail=0&healthy=1&stay=23012&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=p6mFmq8hi4v3ykf8p5Itt5957m5w&sampling=1&z=mqi3f5tb
+  BODY: &post_res=
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702088233&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115938465~115938469~119392696~119392704~119456239~119456247~119527019&dl=pintia.cn%2Fproblem-sets%2Fdashboard&sid=1781701368&sct=1&seg=1&dr=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=2&tfd=23309
+  BODY: en=page_view&_ee=1&_et=17397
+en=user_engagement&_et=3405&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2Fdashboard
+REQ POST https://www.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702088233&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=9&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA%29Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=3&tag_exp=115938465%7E115938469%7E119392696%7E119392704%7E119456239%7E119456247%7E119527019&dl=pintia.cn%2Fproblem-sets%2Fdashboard&sid=1781701368&sct=1&seg=1&dr=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview&dt=PTA+%7C+%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=2&tfd=23309
+  BODY: en=page_view&_ee=1&_et=17397
+en=user_engagement&_et=3405&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2Fdashboard
+RESP 200 https://pintia.cn/problem-sets/2051908430449762304/exam
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://pintia.cn/api/problem-sets/2051908430449762304/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:15:09.344947375Z","exam":{"id":"2061692870835372032","score":145.0,"startAt":"2026-06-02T06:14:19Z","endAt":"2026-07-04T15:59:00Z","acceptCount":14,"examConfig":{},"studentUser":{"studentNumber":"25110476005","name":"孙凤轩","id":"1978980250304086031"},"problemSetId":"2051908430449762304","userId":"1981158601165819904","ended":false,"status":"PROCESSING","resetStatus":false,"adjustAmount":0},"problemSet":{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","description":"","type":"EXERCISE","timeType":"FIXED_TIME","problemSetConfig":{"compilers":["GCC","MODERN_GCC","GXX","CLANG","CLANGXX"],"multipleChoiceMoreThanOneAnswerProblemScoringMethod":"METHOD1","scoringRule":"NORMAL","hideScoreboard":false,"hidingTime":0,"showNameInRanking":false,"hideOtherPro
+RESP 200 https://pintia.cn/api/user-storage/names/answerSettings
+  SNIPPET: {"items":[]}
+RESP 200 https://pintia.cn/api/problem-sets/2051908430449762304/problem-summaries
+  SNIPPET: {"summaries":{"FILL_IN_THE_BLANK_FOR_PROGRAMMING":{"total":6,"totalScore":60},"PROGRAMMING":{"total":20,"totalScore":200}}}
+RESP 200 https://pintia.cn/api/exams/2061692870835372032/problem-sets/2051908430449762304/problem-status
+  SNIPPET: {"problemStatus":[{"id":"2051908430881771520","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":1,"indexInProblemPool":1},{"id":"2051908430885965824","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":2,"indexInProblemPool":1},{"id":"2051908430885965825","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":3,"indexInProblemPool":1},{"id":"2051908430885965826","label":"","score":10,"problemSubmissionStatus":"PROBLEM_SUBMITTED","problemType":"FILL_IN_THE_BLANK_FOR_PROGRAMMING","problemPoolIndex":4,"indexInProblemPool":1},{"id":"20519084308
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2F2051908430449762304%2Fexam%2Foverview&tag=&release=d5d93d902da0ecb69406d9b8a233017e8790e42b&environment=prod&begin=1781702185914&errcount=0&apisucc=0&apifail=0&healthy=1&stay=74380&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=tqmmUqkeiy33svf5UnLCswkeRnk1&sampling=1&z=mqi3fnsg
+  BODY: &post_res=
+RESP 200 https://pintia.cn/problem-sets/dashboard
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://static.pintia.cn/sparkling-daydream/persistent/3rd-party.50a7cca7467f5940464c.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[28158],{64448:(d,m,t)=>{"use strict";var s=t(67294),a=t(63840);function o(e){for(var r="https://reactjs.org/docs/error-decoder.html?invariant="+e,u=1;u<arguments.length;u++)r+="&args[]="+encodeURIComponent(arguments[u]);return"Minified React error #"+e+"; visit "+r+" for the full message or use the non-minified dev environment for full errors and additional helpful warnings."}var l=new Set,c={};function v(e,r){h(e,r),h(e+"Capture",r)}function h(e,r){for(c[e]=r,e=0;e<r.length;e++)l.add(r[e])}var y=!(typeof window=="undefined"||typeof window.document=="undefined"||typeof window.document.createElement=="undefined"),x=Object.prototype.hasOwnProperty,E=/^[:A-Z_a-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u02FF\u0370-\u037D\u037F-\
+RESP 200 https://static.pintia.cn/sparkling-daydream/93581.f96edb49f9f324398730.js
+  SNIPPET: (()=>{var ri=Object.defineProperty;var lo=Object.getOwnPropertySymbols;var oi=Object.prototype.hasOwnProperty,ii=Object.prototype.propertyIsEnumerable;var uo=(F,l,e)=>l in F?ri(F,l,{enumerable:!0,configurable:!0,writable:!0,value:e}):F[l]=e,co=(F,l)=>{for(var e in l||(l={}))oi.call(l,e)&&uo(F,e,l[e]);if(lo)for(var e of lo(l))ii.call(l,e)&&uo(F,e,l[e]);return F};(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[93581],{48579:(F,l,e)=>{"use strict";e.d(l,{Z:()=>b});var n=e(8081),r=e.n(n),a=e(23645),o=e.n(a),h=o()(r());h.push([F.id,'.introjs-overlay{position:absolute;box-sizing:content-box;z-index:999999;opacity:0;transition:all .3s ease-out}.introjs-showElement{z-index:9999999!important}tr.introjs-showElement>td{z-index:9999999!important;position:relative}tr.introjs-showElem
+RESP 200 https://static.pintia.cn/sparkling-daydream/main.03789c6fa657fa915c8c.js
+  SNIPPET: (()=>{(()=>{var __webpack_modules__={9257:(C,i,t)=>{"use strict";t.d(i,{Z:()=>x});var e=t(8081),l=t.n(e),s=t(23645),o=t.n(s),c=t(61667),n=t.n(c),w=new URL(t(42510),t.b),d=o()(l()),_=n()(w);d.push([C.id,`/*
+! tailwindcss v3.4.1 | MIT License | https://tailwindcss.com
+*//*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box; /* 1 */
+  border-width: 0; /* 2 */
+  border-style: solid; /* 2 */
+  border-color: #e5e7eb; /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size a
+RESP 200 https://static.pintia.cn/sparkling-daydream/67804.6fe3dceb7ee950e56336.chunk.js
+  SNIPPET: (()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[67804],{79446:(_,k,w)=>{var f=w(69155),v=w(19885),e="aokcdqn3ly@e629dabd48a9933",a=function(t,i){var u;{if(i.t!=="error"||!(u=t.requestQueue[0])||u.t!=="error"||i.msg!==u.msg){if(i.t==="behavior"){var r=t.requestQueue&&t.requestQueue.length;if(r>0&&t.requestQueue[r-1].t==="behavior"){var s=i.behavior||[];t.requestQueue[r-1].behavior.concat(s)}else t.requestQueue.push(i)}else t.requestQueue.unshift(i);return t.onReady(function(){t.requestTimmer=f.delay(function(){t.clear()},t.requestQueue[0]&&t.requestQueue[0].t==="error"?3e3:-1)}),!0}u.times++}},o=function(t){return this.ver="1.8.30",this._conf=f.ext({},o.dftCon),this.sampleCache={},this.requestQueue=[],this.selfQueue=[],this.sdkFlag=!0,this.hash=f.seq(),this.resetPag
+RESP 200 https://static.pintia.cn/sparkling-daydream/78564.07b48284097ea9de11ac.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[78564],{78564:(C,F,A)=>{A.r(F),A.d(F,{default:()=>B});const B={BatchAddStatus:{name:{EXISTED:"\u5DF2\u5B58\u5728",FAIL:"\u6DFB\u52A0\u5931\u8D25",FAILED:"\u5931\u8D25",NEW:"\u65B0\u589E",PENDING:"\u5F85\u786E\u8BA4",REJECTED:"\u65E0\u6CD5\u6DFB\u52A0",SUCCEEDED:"\u6DFB\u52A0\u6210\u529F"}},BillAccountType:{name:{NONE:"\u65E0",ORGANIZATION:"\u5355\u4F4D",USER:"\u94BB\u77F3",USER_REWARD:"\u91D1\u5E01"}},UnifiedPayChargeMethod:{name:{ALIPAY:"\u652F\u4ED8\u5B9D",CHARGE_CODE:"\u5145\u503C\u7801",OFFLINE:"\u7EBF\u4E0B",UNKNOWN:"\u672A\u77E5",WXPAY:"\u5FAE\u4FE1"}},BillStatus:{name:{CLOSED:"\u5DF2\u5173\u95ED",PENDING:"\u5F85\u4ED8\u6B3E",SUCCESS:"\u5DF2\u5B8C\u6210",UNKNOWN_STATUS:"\u672A\u77E5"}},BillType:{nam
+RESP 200 https://static.pintia.cn/sparkling-daydream/92406.49286a22015edb2d29ba.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[92406],{92406:(E,u,e)=>{e.r(u),e.d(u,{default:()=>F});const F={PeerReviewDetail:{score:"\u8BC4\u5206",judgeDetail:"\u8BC4\u5206\u8BE6\u60C5",comment:"\u8BC4\u8BED",isIllegal:"\u662F\u5426\u8FDD\u89C4",illegalityDetail:"\u8FDD\u89C4\u8BE6\u60C5"},Bill:{account:"\u4EA4\u6613\u8D26\u6237",amount:"\u91D1\u989D",chargeCode:"\u5145\u503C\u4EE3\u7801",unfinishedResponse:"\u7B2C\u4E09\u65B9\u652F\u4ED8\u57FA\u7840\u4FE1\u606F",createAt:"\u4EA4\u6613\u65F6\u95F4",description:"\u63CF\u8FF0",discountType:"\u4F18\u60E0\u7C7B\u578B",id:"ID",objectPrice:"\u5355\u4EF7",oldBalance:"\u4F59\u989D",operatorUserId:"\u64CD\u4F5C\u4EBA",purchaseObject:"\u652F\u4ED8\u5BF9\u8C61",rewardRecord:"\u5956\u52B1\u8BB0\u5F55",status:"\
+RESP 200 https://static.pintia.cn/sparkling-daydream/31322.739ffde6ac83f6a92935.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[31322],{31322:(n,E,B)=>{B.r(E),B.d(E,{default:()=>t});const t={common:{action:"\u64CD\u4F5C",add:"\u65B0\u589E",all:"\u5168\u90E8",cancel:"\u53D6\u6D88",collapse:"\u6536\u8D77",confirm:"\u786E\u8BA4",create:"\u521B\u5EFA",delete:"\u5220\u9664",download:"\u4E0B\u8F7D",edit:"\u7F16\u8F91",editFn:u=>`\u7F16\u8F91${u}`,expand:"\u5C55\u5F00",false:"\u5426",notProvided:"\u672A\u63D0\u4F9B",remove:"\u79FB\u9664",save:"\u4FDD\u5B58",selectAll:"\u5168\u9009",settings:"\u8BBE\u7F6E",status:"\u72B6\u6001",submit:"\u63D0\u4EA4",true:"\u662F",update:"\u66F4\u65B0",updateFn:u=>`\u66F4\u65B0${u}`,view:"\u67E5\u770B",viewFn:u=>`\u67E5\u770B${u}`,error:"\u9519\u8BEF",warning:"\u8B66\u544A",detail:"\u8BE6\u60C5",operation:
+RESP 200 https://static.pintia.cn/sparkling-daydream/4341.ba7ea63d114092a80c19.chunk.js
+  SNIPPET: "use strict";(()=>{(self.webpackChunkbig_front=self.webpackChunkbig_front||[]).push([[4341],{4341:(o,F,t)=>{t.r(F),t.d(F,{default:()=>B});const B={components:{Assets:{Logo:{esMarket:"ES \u6559\u80B2\u8D85\u5E02",pta:"PTA \u7A0B\u5E8F\u8BBE\u8BA1\u7C7B\u5B9E\u9A8C\u8F85\u52A9\u6559\u5B66\u5E73\u53F0"}},Auth:{AuthFormContainer:{welcomeText1:"\u53EA\u9700\u4E00\u4E2A\u767E\u817E\u901A\u884C\u8BC1\u8D26\u53F7",welcomeText2:"\u5373\u53EF\u8BBF\u95EE\u767E\u817E\u6559\u80B2\u65D7\u4E0B\u6240\u6709\u4EA7\u54C1"}},Charge:{ChargeCard:{amountPayable:"\u5E94\u4ED8\u91D1\u989D",diamond:"\u94BB\u77F3",diamondUseHint1:"\u94BB\u77F3\u53EF\u4EE5\u7528\u6765\u8D2D\u4E70\u767E\u817E\u6240\u6709\u4ED8\u8D39\u670D\u52A1\u3001\u8BD5\u5377",diamondUseHint2:"\u94BB\u77F3\u4EC5\u80FD\u7528\u4E8E\u5151\u6362\u767E
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896832,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623750}}
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2Fdashboard&tag=&release=d358a1504c7bec25c89597d7838655f1fbe9c35d&environment=prod&begin=1781702188185&errcount=0&apisucc=0&apifail=0&healthy=1&stay=2114&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=4tmC0qdkiXF3kah1C9d0aIOvv36z&sampling=1&z=mqi3h9ay
+  BODY: &post_res=
+RESP 200 https://pintia.cn/problem-sets/1882327366916743168/exam
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+REQ POST https://pintia.cn/api/problem-sets/1882327366916743168/exams
+  BODY: {}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:16:26.222987766Z","problemSet":{"id":"1882327366916743168","name":"“101计划”核心课程实践教材《数据结构实验指导 - C语言版》题目集","description":"","type":"BOOK","timeType":"ALWAYS_AVAILABLE","problemSetConfig":{"compilers":["GCC","MODERN_GCC","GXX","CLANG","CLANGXX","JAVAC","PYTHON2","PYTHON3","RUBY","BASH","CAT","CLISP","FPC","GO","GHC","LUA","LUAJIT","MCS","NODE","OCAMLC","PHP","PERL","AWK","DMD","RKT","VALAC","VBNC","KOTLIN","SWIFT","OBJC","FORTRAN","OCTAVE","RLANG","ASM","RUST","SCALA","PYPY3","CANGJIE"],"multipleChoiceMoreThanOneAnswerProblemScoringMethod":"METHOD1","scoringRule":"NORMAL","hideScoreboard":false,"hidingTime":0,"showNameInRanking":true,"hideOtherProblemSets":false,"allowStudentLogin":false,"allowedLoginSecondsBeforeStart":0,"omsProtected":false,"allowSubmitExam":fals
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/problem-summaries
+  SNIPPET: {"summaries":{"CODE_COMPLETION":{"total":31,"totalScore":755},"PROGRAMMING":{"total":190,"totalScore":4375},"MULTIPLE_FILE":{"total":4,"totalScore":140}}}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:16:26.482832621Z","exam":{"id":"2067234917228052480","score":0.0,"startAt":"2026-06-17T13:16:26Z","endAt":"2038-01-19T03:14:07Z","acceptCount":0,"examConfig":{},"problemSetId":"1882327366916743168","userId":"1981158601165819904","ended":false,"status":"PROCESSING","resetStatus":false,"adjustAmount":0},"problemSet":{"id":"1882327366916743168","name":"“101计划”核心课程实践教材《数据结构实验指导 - C语言版》题目集","description":"","type":"BOOK","timeType":"ALWAYS_AVAILABLE","problemSetConfig":{"compilers":["GCC","MODERN_GCC","GXX","CLANG","CLANGXX","JAVAC","PYTHON2","PYTHON3","RUBY","BASH","CAT","CLISP","FPC","GO","GHC","LUA","LUAJIT","MCS","NODE","OCAMLC","PHP","PERL","AWK","DMD","RKT","VALAC","VBNC","KOTLIN","SWIFT","OBJC","FORTRAN","OCTAVE","RLANG","ASM","RUST","SCALA","PYPY3","CANGJIE"
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exam-problem-list?problem_type=NO_PROBLEM_TYPE&page=0&limit=100
+  SNIPPET: {"total":0,"problemSetProblems":[],"examLabelByProblemSetProblemId":{}}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exam-problem-list?exam_id=2067234917228052480&problem_type=NO_PROBLEM_TYPE&page=0&limit=100
+  SNIPPET: {"total":0,"problemSetProblems":[],"examLabelByProblemSetProblemId":{}}
+RESP 200 https://pintia.cn/api/user-storage/names/answerSettings
+  SNIPPET: {"items":[]}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exam-problem-list?exam_id=2067234917228052480&problem_type=CODE_COMPLETION&page=0&limit=100
+  SNIPPET: {"total":31,"problemSetProblems":[{"id":"1882327564648853504","label":"练习1-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":1204,"submitCount":6253,"title":"二分查找","type":"CODE_COMPLETION","difficulty":0,"compiler":"GCC","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"1882327366916743168","problemPoolIndex":1,"indexInProblemPool":1},{"id":"1882327564648853505","label":"实验1-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":707,"submitCount":3663,"title":"有序数组的插入","type":"CODE_COMPLETION","difficulty":0,"compiler":"GCC","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"1882327366916743168","problemPoolIndex":2,"indexInProblemPool":1},{"id":"1882327564648853506","label":"练习2-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":472,"submitCount":2760,"tit
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702188440&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=17&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115616985~115938465~115938468~118395333~119392696~119392704~119456239~119456247&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems&sid=1781701368&sct=1&seg=1&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=5383
+  BODY: en=page_view&_ee=1&_et=65&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Foverview&dt=%E9%A2%98%E7%9B%AE%E9%9B%86%E5%85%A5%E5%8F%A3
+en=START_EXAM&_ee=1&_et=181&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Foverview
+en=page_view&_ee=1&_et=22
+en=page_view&_ee=1&_et=63
+en=page_view&_ee=1&_et=165&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6
+REQ POST https://pintia.cn/api/users/user-groups
+  BODY: {"code":"","problemSetId":"1882327366916743168"}
+RESP 404 https://pintia.cn/api/users/user-groups
+  SNIPPET: {"error":{"code":"USER_GROUP_JOIN_CODE_NOT_FOUND","message":"无效邀请码"}}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exam-problem-list?exam_id=2067234917228052480&problem_type=NO_PROBLEM_TYPE&page=0&limit=100
+  SNIPPET: {"total":0,"problemSetProblems":[],"examLabelByProblemSetProblemId":{}}
+RESP 200 https://pintia.cn/api/problem-sets/1882327366916743168/exam-problem-list?exam_id=2067234917228052480&problem_type=CODE_COMPLETION&page=0&limit=100
+  SNIPPET: {"total":31,"problemSetProblems":[{"id":"1882327564648853504","label":"练习1-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":1204,"submitCount":6253,"title":"二分查找","type":"CODE_COMPLETION","difficulty":0,"compiler":"GCC","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"1882327366916743168","problemPoolIndex":1,"indexInProblemPool":1},{"id":"1882327564648853505","label":"实验1-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":707,"submitCount":3663,"title":"有序数组的插入","type":"CODE_COMPLETION","difficulty":0,"compiler":"GCC","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"1882327366916743168","problemPoolIndex":2,"indexInProblemPool":1},{"id":"1882327564648853506","label":"练习2-1","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":472,"submitCount":2760,"tit
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6&tag=&release=d5d93d902da0ecb69406d9b8a233017e8790e42b&environment=prod&begin=1781702238197&errcount=0&apisucc=0&apifail=0&healthy=1&stay=49760&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=nXm6Uq77i2R3sLhInbk44FUlRU26&sampling=1&z=mqi3hb4p
+  BODY: &post_res=
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702188440&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=17&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115616985~115938465~115938468~118395333~119392696~119392704~119456239~119456247&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems&sid=1781701368&sct=1&seg=1&dt=%E5%87%BD%E6%95%B0%E9%A2%98%20-%20%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8%20-%20%E2%80%9C101%E8%AE%A1%E5%88%92%E2%80%9D%E6%A0%B8%E5%BF%83%E8%AF%BE%E7%A8%8B%E5%AE%9E%E8%B7%B5%E6%95%99%E6%9D%90%E3%80%8A%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E6%8C%87%E5%AF%BC%20-%20C%E8%AF%AD%E8%A8%80%E7%89%88%E3%80%8B%E9%A2%98%E7%9B%AE%E9%9B%86&_s=2&tfd=50100
+  BODY: en=page_view&_ee=1&_et=45367
+en=page_view&_ee=1&_et=5&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0
+en=user_engagement&_et=3889&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6
+REQ POST https://www.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702188440&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=17&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA%29Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=3&tag_exp=115616985%7E115938465%7E115938468%7E118395333%7E119392696%7E119392704%7E119456239%7E119456247&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems&sid=1781701368&sct=1&seg=1&dt=%E5%87%BD%E6%95%B0%E9%A2%98+-+%E9%A2%98%E7%9B%AE%E5%88%97%E8%A1%A8+-+%E2%80%9C101%E8%AE%A1%E5%88%92%E2%80%9D%E6%A0%B8%E5%BF%83%E8%AF%BE%E7%A8%8B%E5%AE%9E%E8%B7%B5%E6%95%99%E6%9D%90%E3%80%8A%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%AE%9E%E9%AA%8C%E6%8C%87%E5%AF%BC+-+C%E8%AF%AD%E8%A8%80%E7%89%88%E3%80%8B%E9%A2%98%E7%9B%AE%E9%9B%86&_s=2&tfd=50100
+  BODY: en=page_view&_ee=1&_et=45367
+en=page_view&_ee=1&_et=5&dl=pintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0
+en=user_engagement&_et=3889&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F1882327366916743168%2Fexam%2Fproblems%2Ftype%2F6
+RESP 200 https://pintia.cn/problem-sets/994805046380707840/exam
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+REQ POST https://pintia.cn/api/problem-sets/994805046380707840/exams
+  BODY: {}
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:17:16.154449696Z","problemSet":{"id":"994805046380707840","name":"团体程序设计天梯赛-练习集","description":"","type":"EXERCISE","timeType":"ALWAYS_AVAILABLE","problemSetConfig":{"compilers":["GCC","GXX","CLANG","CLANGXX","JAVAC","PYTHON2","PYTHON3","RUBY","BASH","CAT","CLISP","FPC","GO","GHC","LUA","LUAJIT","MCS","NODE","OCAMLC","PHP","PERL","AWK","DMD","RKT","VALAC","VBNC","KOTLIN","SWIFT","OBJC","FORTRAN","OCTAVE","RLANG","ASM","RUST","SCALA","PYPY3","CANGJIE","MODERN_GCC"],"multipleChoiceMoreThanOneAnswerProblemScoringMethod":"NO_SCORING_METHOD","scoringRule":"NORMAL","hideScoreboard":false,"hidingTime":0,"showNameInRanking":false,"hideOtherProblemSets":false,"allowStudentLogin":false,"allowedLoginSecondsBeforeStart":0,"omsProtected":false,"allowSubmitExam":false,"probl
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/problem-summaries
+  SNIPPET: {"summaries":{"PROGRAMMING":{"total":225,"totalScore":4350}}}
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/exams
+  SNIPPET: {"serverTime":"2026-06-17T13:17:16.309155447Z","exam":{"id":"2067235126699978752","score":0.0,"startAt":"2026-06-17T13:17:16Z","endAt":"2038-01-19T03:14:07Z","acceptCount":0,"examConfig":{},"problemSetId":"994805046380707840","userId":"1981158601165819904","ended":false,"status":"PROCESSING","resetStatus":false,"adjustAmount":0},"problemSet":{"id":"994805046380707840","name":"团体程序设计天梯赛-练习集","description":"","type":"EXERCISE","timeType":"ALWAYS_AVAILABLE","problemSetConfig":{"compilers":["GCC","GXX","CLANG","CLANGXX","JAVAC","PYTHON2","PYTHON3","RUBY","BASH","CAT","CLISP","FPC","GO","GHC","LUA","LUAJIT","MCS","NODE","OCAMLC","PHP","PERL","AWK","DMD","RKT","VALAC","VBNC","KOTLIN","SWIFT","OBJC","FORTRAN","OCTAVE","RLANG","ASM","RUST","SCALA","PYPY3","CANGJIE","MODERN_GCC"],"multipleChoiceMor
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/exam-problem-list?problem_type=NO_PROBLEM_TYPE&page=0&limit=100
+  SNIPPET: {"total":0,"problemSetProblems":[],"examLabelByProblemSetProblemId":{}}
+RESP 200 https://pintia.cn/api/user-storage/names/answerSettings
+  SNIPPET: {"items":[]}
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/exam-problem-list?exam_id=2067235126699978752&problem_type=NO_PROBLEM_TYPE&page=0&limit=100
+  SNIPPET: {"total":0,"problemSetProblems":[],"examLabelByProblemSetProblemId":{}}
+RESP 200 https://pintia.cn/api/problem-sets/994805046380707840/exam-problem-list?exam_id=2067235126699978752&problem_type=PROGRAMMING&page=0&limit=100
+  SNIPPET: {"total":225,"problemSetProblems":[{"id":"994805147132084224","label":"L1-001","score":5,"deadline":"1970-01-01T00:00:00Z","acceptCount":238380,"submitCount":556124,"title":"Hello World","type":"PROGRAMMING","difficulty":0,"compiler":"NO_COMPILER","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"994805046380707840","problemPoolIndex":1,"indexInProblemPool":1},{"id":"994805145370476544","label":"L1-002","score":20,"deadline":"1970-01-01T00:00:00Z","acceptCount":112404,"submitCount":458682,"title":"打印沙漏","type":"PROGRAMMING","difficulty":0,"compiler":"NO_COMPILER","problemStatus":"NO_PROBLEM_STATUS","problemSetId":"994805046380707840","problemPoolIndex":2,"indexInProblemPool":1},{"id":"994805143738892288","label":"L1-003","score":15,"deadline":"1970-01-01T00:00:00Z","acceptCount":112934,"
+REQ POST https://arms-retcode.aliyuncs.com/r.png?t=health&times=1&page=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems%2Ftype%2F7&tag=&release=d5d93d902da0ecb69406d9b8a233017e8790e42b&environment=prod&begin=1781702241734&errcount=0&apisucc=0&apifail=0&healthy=1&stay=3351&sr=1453x986&vp=1453x986&ct=4g&uid=msm6Fqpmiz922qzh3o78s55sX5s0&sid=2kmpUqs7i813F0eUpc8sd8wv4R1d&pid=eksabfi2cn%4094d5b8dc408ab8d&_v=1.8.30&pv_id=snmO1qRwiep32siU6dv5nh3z05X2&sampling=1&z=mqi3ido3
+  BODY: &post_res=
+REQ POST https://analytics.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702238383&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA)Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=2&tag_exp=115938465~115938468~119392696~119392704~119456239~119456247&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems&sid=1781701368&sct=1&seg=1&dt=PTA%20%7C%20%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=3629
+  BODY: en=page_view&_ee=1&_et=107&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Foverview&dt=%E9%A2%98%E7%9B%AE%E9%9B%86%E5%85%A5%E5%8F%A3
+en=page_view&_ee=1&_et=145
+en=START_EXAM&_ee=1&_et=3&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems
+en=page_view&_ee=1&_et=9
+en=page_view&_ee=1&_et=147&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems%2Ftype%2F7
+en=user_engagement&_et=2990&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F9948050463807078
+REQ POST https://www.google.com/g/collect?v=2&tid=G-ZHCNP8KECW&gtm=45je66f1v9135383209za200zd9135383209&_p=1781702238383&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EAAAAGQC&are=1&cid=966251045.1781701369&frm=0&ir=1&pscdl=noapi&rcb=5&sr=1453x986&uaa=x86&uab=64&uafvl=Not%252FA%29Brand%3B99.0.0.0%7CChromium%3B148.0.7778.96&uam=&uamb=0&uap=Windows&uapv=10.0&uaw=0&ul=zh-cn&gaf=3&tag_exp=115938465%7E115938468%7E119392696%7E119392704%7E119456239%7E119456247&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems&sid=1781701368&sct=1&seg=1&dt=PTA+%7C+%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%E7%B1%BB%E5%AE%9E%E9%AA%8C%E8%BE%85%E5%8A%A9%E6%95%99%E5%AD%A6%E5%B9%B3%E5%8F%B0&_s=1&tfd=3629
+  BODY: en=page_view&_ee=1&_et=107&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Foverview&dt=%E9%A2%98%E7%9B%AE%E9%9B%86%E5%85%A5%E5%8F%A3
+en=page_view&_ee=1&_et=145
+en=START_EXAM&_ee=1&_et=3&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems
+en=page_view&_ee=1&_et=9
+en=page_view&_ee=1&_et=147&dl=pintia.cn%2Fproblem-sets%2F994805046380707840%2Fexam%2Fproblems%2Ftype%2F7
+en=user_engagement&_et=2990&dl=https%3A%2F%2Fpintia.cn%2Fproblem-sets%2F9948050463807078
+RESP 200 https://pintia.cn/problem-sets/dashboard
+  SNIPPET: <!doctype html><html><head><meta charset="utf-8"><meta http-equiv="x-ua-compatible" content="ie=edge"><meta name="renderer" content="webkit"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" property="og:description" content="千名教师建设，万道高质量题目，百万用户拼题的程序设计实验辅助教学平台"><meta property="og:image" content="//static.pintia.cn/sparkling-daydream/icons/PTA-logo.svg"><meta property="og:image:width" content="240"><meta property="og:image:height" content="150"><link rel="icon" href="//static.pintia.cn/sparkling-daydream/icons/default/favicon.ico"><title>PTA | 程序设计类实验辅助教学平台</title><style>#splash {
+      position: fixed;
+      left: 0;
+      top: 0;
+      display: -webkit-box;
+      display: -webkit-flex;
+      display: -moz-box;
+      display: -ms-flexbox;
+      dis
+RESP 200 https://passport.pintia.cn/api/u/current
+  SNIPPET: {"user":{"id":"1981158601165819904","email":"2332265368@qq.com","nickname":"孙凤轩","fake":false,"roles":["USER"],"organizationId":"0","isOrganizationAdmin":false,"organizationSubdomain":"","detail":{"gender":"FEMALE","phone":"","mfa":[],"zipCode":"","studentId":"","graduated":false,"firstName":"","lastName":"","schools":[],"experiences":[],"image":"","intention":"","skill":"","location":[]},"info":"","activate":true,"phone":"+8613356677491","realName":"","banned":false,"deregistered":false},"emailLogin":false,"omsLogin":false,"studentUserLogin":false,"studentUser":{"id":"0","studentNumber":"","name":"","userId":"0","image":""},"wechatUser":{"unionId":"","nickname":"","gender":0,"city":"","province":"","country":"","image":"","openId":""},"phoneLogin":true,"organization":{"id":"0","name":"","
+RESP 200 https://pintia.cn/api/problem-sets?filter=%7B%22endAtAfter%22%3A%222026-06-16T16%3A00%3A00.000Z%22%7D&limit=7&order_by=END_AT&asc=true
+  SNIPPET: {"total":9,"problemSets":[{"id":"2051908430449762304","name":"2026春C/C++程序设计A实验6--程序设计综合应用","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:14:27Z","updateAt":"2026-06-06T05:55:56Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1112525668302348288","startAt":"2026-05-06T06:13:00Z","endAt":"2026-07-04T15:59:00Z","duration":0,"ownerOrganizationId":"77","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"2051911938028613632","name":"2026 年春季C/C++程序设计A 训练7 文件和c++","type":"EXERCISE","timeType":"FIXED_TIME","status":"PENDING","organizationName":"山东理工大学","ownerNickname":"陈波","manageable":false,"createAt":"2026-05-06T06:28:23Z","updateAt":"2026-06-02T00:24:02Z"
+RESP 200 https://pintia.cn/api/notifications?filter=%7B%22onlyUnread%22%3Atrue%2C%22type%22%3A%22UNKNOWN_NOTIFICATION_TYPE%22%7D&page=0&limit=9
+  SNIPPET: {"total":0,"notifications":[]}
+RESP 200 https://pintia.cn/api/statics
+  SNIPPET: {"siteStatistics":{"name":"Count","teacherCount":15583,"problemCount":611803,"organizationCount":1604,"userCount":6896832,"courseCount":141,"knowledgePointCount":7218,"problemSetCount":623750}}
+RESP 200 https://pintia.cn/api/problem-sets/always-available
+  SNIPPET: {"problemSets":[{"id":"12","name":"浙大版《C语言程序设计（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:27:38Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","startAt":"1970-01-01T00:00:01Z","endAt":"2038-01-19T03:14:07Z","duration":0,"ownerOrganizationId":"0","stage":"NORMAL","feature":"NONE","sourceProblemSetId":"0"},{"id":"13","name":"浙大版《C语言程序设计实验与习题指导（第3版）》题目集","type":"BOOK","timeType":"ALWAYS_AVAILABLE","status":"PENDING","organizationName":"拼题A","ownerNickname":"admin","manageable":false,"createAt":"2015-08-03T05:28:48Z","updateAt":"2024-07-26T09:13:48Z","scoringRule":"NORMAL","organizationType":"UNKNOWN","ownerId":"1","s
+RESP 200 https://pintia.cn/api/content/dashboard
+  SNIPPET: {"name":"dashboard","content":"{\"sections\":[{\"id\":\"1\",\"title\":\"教材\",\"displayConfigs\":[{\"problemSetId\":\"1882327366916743168\",\"coverType\":\"image\",\"image\":\"e4dacfa9-7319-4e76-8986-9e41555396e2.png\",\"backgroundStyle\":\"linear-gradient(180deg, #F3F5F9 0%, #EEF1F5 100%)\",\"purchaseUrl\":\"https://union-click.jd.com/jdc?e\u003d618%7Cpc%7C\u0026p\u003dJF8BATUJK1olXwABU1pUCU0SCl8IH1sSXw8GUW4ZVxNJXF9RXh5UHw0cSgYYXBcIWDoXSQVJQwYGVFlfAU8SHDZNRwYlGVREFVkiU0NyHR1QTwtOLXl9Jl1VTkcbM2oIGlsUXgcGUFltC0oUC2gBE1sUVDYyVF9tWiXPtdnQvuoJiayNgdbKOEkXAm4LGFgXXg4yVFhZAEoSAmcPHlkXXDYFVFdtUQBWUyo4K2sWbQECXUpbegpFF2l6K2sVbQUyVF9dCU4fAmsAG1kJXQQDXFlcFEsRB2cJHlodXw4HUFhtCkoWB2Y4K4WY7XoHJiIIeilwQG1WXS1RK1Xc2e5MYzIXC2cOCmtGB0R7JAAPDUNiYRxQWw9NOUVrNQs7ACB5AWwORQcdFnN-XCIhWwNXXgcOK14lXQACVm4\"},{\"pr

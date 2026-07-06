@@ -1,0 +1,10 @@
+2026/06/17-21:14:08.201 16f8 Reusing MANIFEST C:\Users\wn666\Desktop\pta\browser_data\Default\Local Storage\leveldb/MANIFEST-000001
+2026/06/17-21:14:08.205 16f8 Recovering log #3
+2026/06/17-21:14:08.206 16f8 Level-0 table #3: started
+2026/06/17-21:14:08.212 16f8 Level-0 table #3: 21812 bytes OK
+2026/06/17-21:14:08.220 16f8 Delete type=0 #3
+2026/06/17-21:17:08.469 6ef0 Level-0 table #6: started
+2026/06/17-21:17:08.476 6ef0 Level-0 table #6: 25805 bytes OK
+2026/06/17-21:17:08.477 6ef0 Delete type=0 #4
+2026/06/17-21:17:25.323 16f8 Level-0 table #8: started
+2026/06/17-21:17:25.337 16f8 Level-0 table #8: 18259 bytes OK
